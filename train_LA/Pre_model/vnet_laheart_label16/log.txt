@@ -1,0 +1,841 @@
+[20:22:20.506] ================ START PRE-TRAINING (3D VNet) ================
+[20:22:20.506] Namespace(afce_lr=0.0001, base_lr=0.01, batch_size=4, consistency=0.1, consistency_rampup=200.0, deterministic=1, disagreement_weight=0.2, exp='Beta_FFT_LAHeart', gpu='0', label_num=16, labeled_bs=2, max_iterations=30000, num_classes=2, pre_iterations=10000, root_path='/home/xuxf/MISCode/beta-FFT-main_new/data/LA/data/2018LA_Seg_Training_Set/', seed=1337, u_weight=0.5)
+[20:22:20.672] Start pre_training using VNet (3D)
+[20:22:23.667] Pretrain Iter 50: loss: 0.362707, dice_loss: 0.413439, ce_loss: 0.311975
+[20:22:26.393] Pretrain Iter 100: loss: 0.284668, dice_loss: 0.323850, ce_loss: 0.245486
+[20:22:28.934] Pretrain Iter 150: loss: 0.293582, dice_loss: 0.327668, ce_loss: 0.259497
+[20:22:31.653] Pretrain Iter 200: loss: 0.200766, dice_loss: 0.219094, ce_loss: 0.182438
+[20:22:34.304] Pretrain Iter 250: loss: 0.198965, dice_loss: 0.181673, ce_loss: 0.216257
+[20:22:37.084] Pretrain Iter 300: loss: 0.133896, dice_loss: 0.140103, ce_loss: 0.127689
+[20:22:39.642] Pretrain Iter 350: loss: 0.106106, dice_loss: 0.085751, ce_loss: 0.126461
+[20:22:42.383] Pretrain Iter 400: loss: 0.206140, dice_loss: 0.196841, ce_loss: 0.215439
+[20:22:45.094] Pretrain Iter 450: loss: 0.135045, dice_loss: 0.142251, ce_loss: 0.127839
+[20:22:47.683] Pretrain Iter 500: loss: 0.089921, dice_loss: 0.078463, ce_loss: 0.101380
+[20:23:13.047] iteration 500 : best mean_dice : 0.637269
+[20:23:15.795] Pretrain Iter 550: loss: 0.087010, dice_loss: 0.072323, ce_loss: 0.101697
+[20:23:18.351] Pretrain Iter 600: loss: 0.089892, dice_loss: 0.098501, ce_loss: 0.081283
+[20:23:21.124] Pretrain Iter 650: loss: 0.084655, dice_loss: 0.086136, ce_loss: 0.083174
+[20:23:23.669] Pretrain Iter 700: loss: 0.076453, dice_loss: 0.078440, ce_loss: 0.074467
+[20:23:26.438] Pretrain Iter 750: loss: 0.105236, dice_loss: 0.092741, ce_loss: 0.117730
+[20:23:28.987] Pretrain Iter 800: loss: 0.076916, dice_loss: 0.086291, ce_loss: 0.067542
+[20:23:31.770] Pretrain Iter 850: loss: 0.087753, dice_loss: 0.094714, ce_loss: 0.080793
+[20:23:34.539] Pretrain Iter 900: loss: 0.049524, dice_loss: 0.049023, ce_loss: 0.050024
+[20:23:37.104] Pretrain Iter 950: loss: 0.047178, dice_loss: 0.047155, ce_loss: 0.047202
+[20:23:39.856] Pretrain Iter 1000: loss: 0.076441, dice_loss: 0.080820, ce_loss: 0.072063
+[20:24:04.437] iteration 1000 : best mean_dice : 0.699331
+[20:24:06.985] Pretrain Iter 1050: loss: 0.050811, dice_loss: 0.055787, ce_loss: 0.045836
+[20:24:09.780] Pretrain Iter 1100: loss: 0.050084, dice_loss: 0.045835, ce_loss: 0.054333
+[20:24:12.333] Pretrain Iter 1150: loss: 0.066100, dice_loss: 0.061203, ce_loss: 0.070998
+[20:24:15.097] Pretrain Iter 1200: loss: 0.067637, dice_loss: 0.077694, ce_loss: 0.057581
+[20:24:17.837] Pretrain Iter 1250: loss: 0.068704, dice_loss: 0.061661, ce_loss: 0.075746
+[20:24:20.416] Pretrain Iter 1300: loss: 0.048718, dice_loss: 0.044058, ce_loss: 0.053379
+[20:24:23.170] Pretrain Iter 1350: loss: 0.045943, dice_loss: 0.037445, ce_loss: 0.054442
+[20:24:25.734] Pretrain Iter 1400: loss: 0.068218, dice_loss: 0.076519, ce_loss: 0.059918
+[20:24:28.496] Pretrain Iter 1450: loss: 0.054030, dice_loss: 0.052602, ce_loss: 0.055459
+[20:24:31.062] Pretrain Iter 1500: loss: 0.211799, dice_loss: 0.189553, ce_loss: 0.234044
+[20:24:59.626] Pretrain Iter 1550: loss: 0.084868, dice_loss: 0.089269, ce_loss: 0.080466
+[20:25:02.180] Pretrain Iter 1600: loss: 0.111971, dice_loss: 0.119589, ce_loss: 0.104352
+[20:25:04.954] Pretrain Iter 1650: loss: 0.061876, dice_loss: 0.061440, ce_loss: 0.062311
+[20:25:07.695] Pretrain Iter 1700: loss: 0.108684, dice_loss: 0.089814, ce_loss: 0.127554
+[20:25:10.282] Pretrain Iter 1750: loss: 0.198527, dice_loss: 0.226692, ce_loss: 0.170363
+[20:25:13.056] Pretrain Iter 1800: loss: 0.073491, dice_loss: 0.084243, ce_loss: 0.062740
+[20:25:15.612] Pretrain Iter 1850: loss: 0.070151, dice_loss: 0.088613, ce_loss: 0.051690
+[20:25:18.363] Pretrain Iter 1900: loss: 0.050532, dice_loss: 0.047009, ce_loss: 0.054056
+[20:25:20.914] Pretrain Iter 1950: loss: 0.040314, dice_loss: 0.037204, ce_loss: 0.043424
+[20:25:23.709] Pretrain Iter 2000: loss: 0.068922, dice_loss: 0.077985, ce_loss: 0.059859
+[20:25:48.720] iteration 2000 : best mean_dice : 0.771413
+[20:25:51.467] Pretrain Iter 2050: loss: 0.052622, dice_loss: 0.053366, ce_loss: 0.051879
+[20:25:54.054] Pretrain Iter 2100: loss: 0.038997, dice_loss: 0.036677, ce_loss: 0.041318
+[20:25:56.828] Pretrain Iter 2150: loss: 0.046072, dice_loss: 0.051247, ce_loss: 0.040898
+[20:25:59.398] Pretrain Iter 2200: loss: 0.070945, dice_loss: 0.078187, ce_loss: 0.063702
+[20:26:02.162] Pretrain Iter 2250: loss: 0.066486, dice_loss: 0.065587, ce_loss: 0.067386
+[20:26:04.726] Pretrain Iter 2300: loss: 0.040326, dice_loss: 0.039455, ce_loss: 0.041198
+[20:26:07.492] Pretrain Iter 2350: loss: 0.046054, dice_loss: 0.041759, ce_loss: 0.050349
+[20:26:10.046] Pretrain Iter 2400: loss: 0.060709, dice_loss: 0.064854, ce_loss: 0.056564
+[20:26:12.855] Pretrain Iter 2450: loss: 0.051830, dice_loss: 0.051076, ce_loss: 0.052584
+[20:26:15.639] Pretrain Iter 2500: loss: 0.035440, dice_loss: 0.034618, ce_loss: 0.036262
+[20:26:42.318] Pretrain Iter 2550: loss: 0.040087, dice_loss: 0.038252, ce_loss: 0.041922
+[20:26:45.110] Pretrain Iter 2600: loss: 0.055770, dice_loss: 0.056069, ce_loss: 0.055472
+[20:26:47.672] Pretrain Iter 2650: loss: 0.058847, dice_loss: 0.055216, ce_loss: 0.062478
+[20:26:50.444] Pretrain Iter 2700: loss: 0.033908, dice_loss: 0.033672, ce_loss: 0.034144
+[20:26:52.997] Pretrain Iter 2750: loss: 0.032887, dice_loss: 0.030983, ce_loss: 0.034791
+[20:26:55.764] Pretrain Iter 2800: loss: 0.049494, dice_loss: 0.055102, ce_loss: 0.043886
+[20:26:58.532] Pretrain Iter 2850: loss: 0.030702, dice_loss: 0.032186, ce_loss: 0.029218
+[20:27:01.116] Pretrain Iter 2900: loss: 0.032395, dice_loss: 0.031074, ce_loss: 0.033716
+[20:27:03.904] Pretrain Iter 2950: loss: 0.032146, dice_loss: 0.032487, ce_loss: 0.031805
+[20:27:06.472] Pretrain Iter 3000: loss: 0.051364, dice_loss: 0.052900, ce_loss: 0.049827
+[20:27:33.384] Pretrain Iter 3050: loss: 0.037354, dice_loss: 0.037566, ce_loss: 0.037142
+[20:27:35.941] Pretrain Iter 3100: loss: 0.032300, dice_loss: 0.030207, ce_loss: 0.034392
+[20:27:38.717] Pretrain Iter 3150: loss: 0.029956, dice_loss: 0.028158, ce_loss: 0.031755
+[20:27:41.272] Pretrain Iter 3200: loss: 0.033178, dice_loss: 0.040531, ce_loss: 0.025825
+[20:27:44.045] Pretrain Iter 3250: loss: 0.049772, dice_loss: 0.043753, ce_loss: 0.055791
+[20:27:46.814] Pretrain Iter 3300: loss: 0.030214, dice_loss: 0.029857, ce_loss: 0.030571
+[20:27:49.390] Pretrain Iter 3350: loss: 0.034893, dice_loss: 0.035069, ce_loss: 0.034718
+[20:27:52.193] Pretrain Iter 3400: loss: 0.036725, dice_loss: 0.040331, ce_loss: 0.033119
+[20:27:54.775] Pretrain Iter 3450: loss: 0.033046, dice_loss: 0.034882, ce_loss: 0.031210
+[20:27:57.501] Pretrain Iter 3500: loss: 0.031961, dice_loss: 0.029728, ce_loss: 0.034194
+[20:28:22.598] iteration 3500 : best mean_dice : 0.776148
+[20:28:25.173] Pretrain Iter 3550: loss: 0.029977, dice_loss: 0.032229, ce_loss: 0.027725
+[20:28:27.971] Pretrain Iter 3600: loss: 0.030458, dice_loss: 0.036841, ce_loss: 0.024076
+[20:28:30.743] Pretrain Iter 3650: loss: 0.029002, dice_loss: 0.034155, ce_loss: 0.023849
+[20:28:33.316] Pretrain Iter 3700: loss: 0.034730, dice_loss: 0.029308, ce_loss: 0.040152
+[20:28:36.085] Pretrain Iter 3750: loss: 0.031237, dice_loss: 0.031680, ce_loss: 0.030794
+[20:28:38.664] Pretrain Iter 3800: loss: 0.038312, dice_loss: 0.044899, ce_loss: 0.031725
+[20:28:41.437] Pretrain Iter 3850: loss: 0.040133, dice_loss: 0.035391, ce_loss: 0.044874
+[20:28:43.987] Pretrain Iter 3900: loss: 0.101297, dice_loss: 0.113272, ce_loss: 0.089323
+[20:28:46.752] Pretrain Iter 3950: loss: 0.033270, dice_loss: 0.030113, ce_loss: 0.036426
+[20:28:49.310] Pretrain Iter 4000: loss: 0.031688, dice_loss: 0.040188, ce_loss: 0.023188
+[20:29:17.243] Pretrain Iter 4050: loss: 0.026526, dice_loss: 0.027867, ce_loss: 0.025186
+[20:29:19.991] Pretrain Iter 4100: loss: 0.032519, dice_loss: 0.031236, ce_loss: 0.033803
+[20:29:22.558] Pretrain Iter 4150: loss: 0.026361, dice_loss: 0.029180, ce_loss: 0.023541
+[20:29:25.311] Pretrain Iter 4200: loss: 0.034617, dice_loss: 0.038241, ce_loss: 0.030992
+[20:29:27.904] Pretrain Iter 4250: loss: 0.030388, dice_loss: 0.031570, ce_loss: 0.029206
+[20:29:30.684] Pretrain Iter 4300: loss: 0.033596, dice_loss: 0.031575, ce_loss: 0.035616
+[20:29:33.236] Pretrain Iter 4350: loss: 0.026344, dice_loss: 0.024455, ce_loss: 0.028232
+[20:29:36.005] Pretrain Iter 4400: loss: 0.031350, dice_loss: 0.037107, ce_loss: 0.025593
+[20:29:38.779] Pretrain Iter 4450: loss: 0.029781, dice_loss: 0.033203, ce_loss: 0.026360
+[20:29:41.354] Pretrain Iter 4500: loss: 0.026825, dice_loss: 0.025809, ce_loss: 0.027841
+[20:30:06.234] iteration 4500 : best mean_dice : 0.777888
+[20:30:09.003] Pretrain Iter 4550: loss: 0.032759, dice_loss: 0.029603, ce_loss: 0.035915
+[20:30:11.577] Pretrain Iter 4600: loss: 0.033192, dice_loss: 0.035967, ce_loss: 0.030417
+[20:30:14.336] Pretrain Iter 4650: loss: 0.025360, dice_loss: 0.030508, ce_loss: 0.020211
+[20:30:16.906] Pretrain Iter 4700: loss: 0.022505, dice_loss: 0.023964, ce_loss: 0.021047
+[20:30:19.677] Pretrain Iter 4750: loss: 0.040005, dice_loss: 0.033880, ce_loss: 0.046130
+[20:30:22.262] Pretrain Iter 4800: loss: 0.033999, dice_loss: 0.043069, ce_loss: 0.024929
+[20:30:25.057] Pretrain Iter 4850: loss: 0.036236, dice_loss: 0.035924, ce_loss: 0.036548
+[20:30:27.835] Pretrain Iter 4900: loss: 0.029990, dice_loss: 0.028078, ce_loss: 0.031901
+[20:30:30.401] Pretrain Iter 4950: loss: 0.024009, dice_loss: 0.024894, ce_loss: 0.023123
+[20:30:33.161] Pretrain Iter 5000: loss: 0.028653, dice_loss: 0.033926, ce_loss: 0.023380
+[20:31:00.454] Pretrain Iter 5050: loss: 0.053187, dice_loss: 0.040751, ce_loss: 0.065624
+[20:31:03.220] Pretrain Iter 5100: loss: 0.024361, dice_loss: 0.024789, ce_loss: 0.023933
+[20:31:05.789] Pretrain Iter 5150: loss: 0.026096, dice_loss: 0.027497, ce_loss: 0.024694
+[20:31:08.572] Pretrain Iter 5200: loss: 0.039881, dice_loss: 0.038988, ce_loss: 0.040773
+[20:31:11.351] Pretrain Iter 5250: loss: 0.025869, dice_loss: 0.025786, ce_loss: 0.025951
+[20:31:13.952] Pretrain Iter 5300: loss: 0.024675, dice_loss: 0.023673, ce_loss: 0.025678
+[20:31:16.714] Pretrain Iter 5350: loss: 0.027571, dice_loss: 0.028378, ce_loss: 0.026764
+[20:31:19.305] Pretrain Iter 5400: loss: 0.030595, dice_loss: 0.040800, ce_loss: 0.020389
+[20:31:22.106] Pretrain Iter 5450: loss: 0.021577, dice_loss: 0.025431, ce_loss: 0.017723
+[20:31:24.668] Pretrain Iter 5500: loss: 0.021716, dice_loss: 0.022319, ce_loss: 0.021113
+[20:31:52.165] Pretrain Iter 5550: loss: 0.023337, dice_loss: 0.024885, ce_loss: 0.021789
+[20:31:54.726] Pretrain Iter 5600: loss: 0.026112, dice_loss: 0.034026, ce_loss: 0.018199
+[20:31:57.519] Pretrain Iter 5650: loss: 0.023831, dice_loss: 0.027998, ce_loss: 0.019664
+[20:32:00.279] Pretrain Iter 5700: loss: 0.021286, dice_loss: 0.021722, ce_loss: 0.020850
+[20:32:02.845] Pretrain Iter 5750: loss: 0.024997, dice_loss: 0.025527, ce_loss: 0.024466
+[20:32:05.613] Pretrain Iter 5800: loss: 0.035134, dice_loss: 0.043361, ce_loss: 0.026907
+[20:32:08.170] Pretrain Iter 5850: loss: 0.026112, dice_loss: 0.026085, ce_loss: 0.026139
+[20:32:10.950] Pretrain Iter 5900: loss: 0.022640, dice_loss: 0.023436, ce_loss: 0.021844
+[20:32:13.513] Pretrain Iter 5950: loss: 0.023689, dice_loss: 0.023767, ce_loss: 0.023611
+[20:32:16.290] Pretrain Iter 6000: loss: 0.025612, dice_loss: 0.029667, ce_loss: 0.021556
+[20:32:43.766] Pretrain Iter 6050: loss: 0.026151, dice_loss: 0.025449, ce_loss: 0.026852
+[20:32:46.338] Pretrain Iter 6100: loss: 0.020999, dice_loss: 0.020136, ce_loss: 0.021863
+[20:32:49.106] Pretrain Iter 6150: loss: 0.028073, dice_loss: 0.025157, ce_loss: 0.030988
+[20:32:51.668] Pretrain Iter 6200: loss: 0.030136, dice_loss: 0.034270, ce_loss: 0.026003
+[20:32:54.423] Pretrain Iter 6250: loss: 0.022940, dice_loss: 0.023199, ce_loss: 0.022682
+[20:32:56.982] Pretrain Iter 6300: loss: 0.022820, dice_loss: 0.023353, ce_loss: 0.022287
+[20:32:59.760] Pretrain Iter 6350: loss: 0.029447, dice_loss: 0.027467, ce_loss: 0.031426
+[20:33:02.310] Pretrain Iter 6400: loss: 0.023387, dice_loss: 0.026457, ce_loss: 0.020317
+[20:33:05.088] Pretrain Iter 6450: loss: 0.022772, dice_loss: 0.026204, ce_loss: 0.019340
+[20:33:07.854] Pretrain Iter 6500: loss: 0.028277, dice_loss: 0.026585, ce_loss: 0.029969
+[20:33:32.551] iteration 6500 : best mean_dice : 0.805466
+[20:33:35.129] Pretrain Iter 6550: loss: 0.024250, dice_loss: 0.022072, ce_loss: 0.026429
+[20:33:37.885] Pretrain Iter 6600: loss: 0.020930, dice_loss: 0.026115, ce_loss: 0.015745
+[20:33:40.445] Pretrain Iter 6650: loss: 0.024637, dice_loss: 0.024359, ce_loss: 0.024915
+[20:33:43.199] Pretrain Iter 6700: loss: 0.020612, dice_loss: 0.020151, ce_loss: 0.021074
+[20:33:45.755] Pretrain Iter 6750: loss: 0.023378, dice_loss: 0.023813, ce_loss: 0.022942
+[20:33:48.495] Pretrain Iter 6800: loss: 0.034624, dice_loss: 0.037130, ce_loss: 0.032117
+[20:33:51.248] Pretrain Iter 6850: loss: 0.027114, dice_loss: 0.025639, ce_loss: 0.028589
+[20:33:53.845] Pretrain Iter 6900: loss: 0.024910, dice_loss: 0.022996, ce_loss: 0.026825
+[20:33:56.600] Pretrain Iter 6950: loss: 0.102505, dice_loss: 0.114754, ce_loss: 0.090256
+[20:33:59.171] Pretrain Iter 7000: loss: 0.021882, dice_loss: 0.027892, ce_loss: 0.015872
+[20:34:27.069] Pretrain Iter 7050: loss: 0.019896, dice_loss: 0.021014, ce_loss: 0.018778
+[20:34:29.624] Pretrain Iter 7100: loss: 0.020152, dice_loss: 0.020437, ce_loss: 0.019867
+[20:34:32.435] Pretrain Iter 7150: loss: 0.021662, dice_loss: 0.020190, ce_loss: 0.023134
+[20:34:34.986] Pretrain Iter 7200: loss: 0.027226, dice_loss: 0.030576, ce_loss: 0.023876
+[20:34:37.775] Pretrain Iter 7250: loss: 0.023549, dice_loss: 0.023462, ce_loss: 0.023636
+[20:34:40.532] Pretrain Iter 7300: loss: 0.019934, dice_loss: 0.019227, ce_loss: 0.020641
+[20:34:43.097] Pretrain Iter 7350: loss: 0.021485, dice_loss: 0.022198, ce_loss: 0.020773
+[20:34:45.864] Pretrain Iter 7400: loss: 0.028638, dice_loss: 0.029489, ce_loss: 0.027786
+[20:34:48.420] Pretrain Iter 7450: loss: 0.026465, dice_loss: 0.024753, ce_loss: 0.028177
+[20:34:51.210] Pretrain Iter 7500: loss: 0.023148, dice_loss: 0.021580, ce_loss: 0.024715
+[20:35:18.842] Pretrain Iter 7550: loss: 0.018433, dice_loss: 0.019103, ce_loss: 0.017762
+[20:35:21.660] Pretrain Iter 7600: loss: 0.023979, dice_loss: 0.028509, ce_loss: 0.019449
+[20:35:24.429] Pretrain Iter 7650: loss: 0.020818, dice_loss: 0.020981, ce_loss: 0.020654
+[20:35:27.003] Pretrain Iter 7700: loss: 0.021894, dice_loss: 0.021054, ce_loss: 0.022734
+[20:35:29.794] Pretrain Iter 7750: loss: 0.022719, dice_loss: 0.020802, ce_loss: 0.024635
+[20:35:32.371] Pretrain Iter 7800: loss: 0.077255, dice_loss: 0.072960, ce_loss: 0.081551
+[20:35:35.136] Pretrain Iter 7850: loss: 0.020894, dice_loss: 0.024302, ce_loss: 0.017486
+[20:35:37.690] Pretrain Iter 7900: loss: 0.022329, dice_loss: 0.021376, ce_loss: 0.023283
+[20:35:40.470] Pretrain Iter 7950: loss: 0.024834, dice_loss: 0.025400, ce_loss: 0.024267
+[20:35:43.026] Pretrain Iter 8000: loss: 0.020553, dice_loss: 0.025044, ce_loss: 0.016063
+[20:36:10.458] Pretrain Iter 8050: loss: 0.019388, dice_loss: 0.020531, ce_loss: 0.018245
+[20:36:13.259] Pretrain Iter 8100: loss: 0.023380, dice_loss: 0.022698, ce_loss: 0.024063
+[20:36:15.831] Pretrain Iter 8150: loss: 0.023645, dice_loss: 0.022103, ce_loss: 0.025188
+[20:36:18.614] Pretrain Iter 8200: loss: 0.026671, dice_loss: 0.032921, ce_loss: 0.020421
+[20:36:21.202] Pretrain Iter 8250: loss: 0.023365, dice_loss: 0.022645, ce_loss: 0.024086
+[20:36:23.968] Pretrain Iter 8300: loss: 0.023526, dice_loss: 0.022235, ce_loss: 0.024817
+[20:36:26.507] Pretrain Iter 8350: loss: 0.019594, dice_loss: 0.018172, ce_loss: 0.021017
+[20:36:29.273] Pretrain Iter 8400: loss: 0.074282, dice_loss: 0.069312, ce_loss: 0.079252
+[20:36:32.063] Pretrain Iter 8450: loss: 0.021875, dice_loss: 0.022216, ce_loss: 0.021534
+[20:36:34.626] Pretrain Iter 8500: loss: 0.020753, dice_loss: 0.020425, ce_loss: 0.021080
+[20:37:02.156] Pretrain Iter 8550: loss: 0.017764, dice_loss: 0.017980, ce_loss: 0.017547
+[20:37:04.717] Pretrain Iter 8600: loss: 0.022680, dice_loss: 0.026556, ce_loss: 0.018805
+[20:37:07.504] Pretrain Iter 8650: loss: 0.018599, dice_loss: 0.021166, ce_loss: 0.016032
+[20:37:10.082] Pretrain Iter 8700: loss: 0.017979, dice_loss: 0.018120, ce_loss: 0.017838
+[20:37:12.848] Pretrain Iter 8750: loss: 0.069866, dice_loss: 0.073075, ce_loss: 0.066657
+[20:37:15.412] Pretrain Iter 8800: loss: 0.024554, dice_loss: 0.029609, ce_loss: 0.019500
+[20:37:18.195] Pretrain Iter 8850: loss: 0.019127, dice_loss: 0.019550, ce_loss: 0.018704
+[20:37:20.980] Pretrain Iter 8900: loss: 0.019100, dice_loss: 0.020411, ce_loss: 0.017789
+[20:37:23.578] Pretrain Iter 8950: loss: 0.023151, dice_loss: 0.021181, ce_loss: 0.025121
+[20:37:26.342] Pretrain Iter 9000: loss: 0.021963, dice_loss: 0.025961, ce_loss: 0.017964
+[20:37:53.690] Pretrain Iter 9050: loss: 0.016969, dice_loss: 0.020191, ce_loss: 0.013748
+[20:37:56.469] Pretrain Iter 9100: loss: 0.021651, dice_loss: 0.020936, ce_loss: 0.022366
+[20:37:59.023] Pretrain Iter 9150: loss: 0.017237, dice_loss: 0.018621, ce_loss: 0.015853
+[20:38:01.786] Pretrain Iter 9200: loss: 0.019062, dice_loss: 0.023872, ce_loss: 0.014252
+[20:38:04.534] Pretrain Iter 9250: loss: 0.017293, dice_loss: 0.020686, ce_loss: 0.013901
+[20:38:07.105] Pretrain Iter 9300: loss: 0.018198, dice_loss: 0.018307, ce_loss: 0.018088
+[20:38:09.851] Pretrain Iter 9350: loss: 0.023509, dice_loss: 0.021462, ce_loss: 0.025556
+[20:38:12.420] Pretrain Iter 9400: loss: 0.020657, dice_loss: 0.024054, ce_loss: 0.017260
+[20:38:15.172] Pretrain Iter 9450: loss: 0.023662, dice_loss: 0.023612, ce_loss: 0.023712
+[20:38:17.741] Pretrain Iter 9500: loss: 0.078024, dice_loss: 0.087561, ce_loss: 0.068488
+[20:38:45.148] Pretrain Iter 9550: loss: 0.045088, dice_loss: 0.031584, ce_loss: 0.058591
+[20:38:47.732] Pretrain Iter 9600: loss: 0.020284, dice_loss: 0.025529, ce_loss: 0.015039
+[20:38:50.537] Pretrain Iter 9650: loss: 0.018305, dice_loss: 0.020606, ce_loss: 0.016004
+[20:38:53.294] Pretrain Iter 9700: loss: 0.017218, dice_loss: 0.016718, ce_loss: 0.017718
+[20:38:55.879] Pretrain Iter 9750: loss: 0.021153, dice_loss: 0.019984, ce_loss: 0.022322
+[20:38:58.633] Pretrain Iter 9800: loss: 0.017572, dice_loss: 0.021098, ce_loss: 0.014045
+[20:39:01.214] Pretrain Iter 9850: loss: 0.048228, dice_loss: 0.034861, ce_loss: 0.061594
+[20:39:03.997] Pretrain Iter 9900: loss: 0.017005, dice_loss: 0.017802, ce_loss: 0.016208
+[20:39:06.561] Pretrain Iter 9950: loss: 0.022447, dice_loss: 0.019987, ce_loss: 0.024907
+[20:39:09.361] Pretrain Iter 10000: loss: 0.018166, dice_loss: 0.022021, ce_loss: 0.014311
+[20:39:34.278] ================ START SELF-TRAINING (3D VNet) ================
+[20:39:34.278] Namespace(afce_lr=0.0001, base_lr=0.01, batch_size=4, consistency=0.1, consistency_rampup=200.0, deterministic=1, disagreement_weight=0.2, exp='Beta_FFT_LAHeart', gpu='0', label_num=16, labeled_bs=2, max_iterations=30000, num_classes=2, pre_iterations=10000, root_path='/home/xuxf/MISCode/beta-FFT-main_new/data/LA/data/2018LA_Seg_Training_Set/', seed=1337, u_weight=0.5)
+[20:39:34.421] Start self_training with VNet (3D)
+[20:40:08.481] iter 50: loss: 3.230675, model1_loss: 1.357451, model2_loss: 1.333489, disagreement: 0.000854
+[20:40:41.972] iter 100: loss: 2.769714, model1_loss: 1.161236, model2_loss: 1.142064, disagreement: 0.001532
+[20:41:13.754] iter 150: loss: 3.060025, model1_loss: 1.213983, model2_loss: 1.258681, disagreement: 0.001650
+[20:41:47.514] iter 200: loss: 3.012676, model1_loss: 1.174409, model2_loss: 1.289963, disagreement: 0.000856
+[20:42:18.940] iter 250: loss: 2.378837, model1_loss: 0.901478, model2_loss: 1.044432, disagreement: 0.000781
+[20:42:52.423] iter 300: loss: 2.959644, model1_loss: 1.084802, model2_loss: 1.343979, disagreement: 0.002777
+[20:43:23.672] iter 350: loss: 1.961465, model1_loss: 0.840630, model2_loss: 0.880174, disagreement: 0.001194
+[20:43:57.625] iter 400: loss: 2.817213, model1_loss: 1.169653, model2_loss: 1.242045, disagreement: 0.001088
+[20:44:30.932] iter 450: loss: 2.245548, model1_loss: 0.843655, model2_loss: 1.036798, disagreement: 0.000405
+[20:45:02.727] iter 500: loss: 2.160205, model1_loss: 0.988873, model2_loss: 0.927842, disagreement: 0.000334
+[20:45:29.028] iteration 500 : model1_mean_dice : 0.680651
+[20:45:54.088] iteration 500 : model2_mean_dice : 0.696027
+[20:46:27.624] iter 550: loss: 1.615721, model1_loss: 0.618123, model2_loss: 0.687714, disagreement: 0.000910
+[20:46:58.667] iter 600: loss: 1.907347, model1_loss: 0.748536, model2_loss: 0.842285, disagreement: 0.000654
+[20:47:32.579] iter 650: loss: 1.938556, model1_loss: 0.806371, model2_loss: 0.905275, disagreement: 0.000842
+[20:48:04.061] iter 700: loss: 2.005410, model1_loss: 0.750665, model2_loss: 1.035264, disagreement: 0.000762
+[20:48:37.995] iter 750: loss: 1.951211, model1_loss: 0.844640, model2_loss: 0.706021, disagreement: 0.000905
+[20:49:09.238] iter 800: loss: 1.803733, model1_loss: 0.632770, model2_loss: 0.697555, disagreement: 0.001789
+[20:49:43.662] iter 850: loss: 2.103816, model1_loss: 0.888980, model2_loss: 1.006528, disagreement: 0.001289
+[20:50:17.104] iter 900: loss: 2.064508, model1_loss: 0.801286, model2_loss: 1.058948, disagreement: 0.000253
+[20:50:48.975] iter 950: loss: 2.088140, model1_loss: 0.936236, model2_loss: 1.037644, disagreement: 0.000977
+[20:51:23.207] iter 1000: loss: 2.334165, model1_loss: 1.062994, model2_loss: 1.027154, disagreement: 0.001280
+[20:51:49.737] iteration 1000 : model1_mean_dice : 0.805607
+[20:52:15.096] iteration 1000 : model2_mean_dice : 0.713529
+[20:52:45.882] iter 1050: loss: 2.225387, model1_loss: 0.893430, model2_loss: 1.160465, disagreement: 0.001175
+[20:53:19.531] iter 1100: loss: 2.451902, model1_loss: 1.166357, model2_loss: 1.088939, disagreement: 0.000509
+[20:53:50.823] iter 1150: loss: 1.437632, model1_loss: 0.628192, model2_loss: 0.675720, disagreement: 0.000286
+[20:54:24.954] iter 1200: loss: 3.324805, model1_loss: 1.491981, model2_loss: 1.560669, disagreement: 0.000755
+[20:54:58.421] iter 1250: loss: 1.414959, model1_loss: 0.597660, model2_loss: 0.610200, disagreement: 0.000706
+[20:55:30.183] iter 1300: loss: 1.750808, model1_loss: 0.641069, model2_loss: 0.859139, disagreement: 0.000166
+[20:56:04.332] iter 1350: loss: 2.734253, model1_loss: 1.211475, model2_loss: 1.327285, disagreement: 0.000426
+[20:56:35.484] iter 1400: loss: 2.448997, model1_loss: 1.120990, model2_loss: 0.924891, disagreement: 0.000426
+[20:57:09.665] iter 1450: loss: 1.376445, model1_loss: 0.596445, model2_loss: 0.627726, disagreement: 0.000698
+[20:57:41.203] iter 1500: loss: 1.711269, model1_loss: 0.753398, model2_loss: 0.822981, disagreement: 0.001163
+[20:58:06.460] iteration 1500 : model1_mean_dice : 0.837774
+[20:58:32.141] iteration 1500 : model2_mean_dice : 0.790361
+[20:59:06.194] iter 1550: loss: 1.909119, model1_loss: 0.848634, model2_loss: 0.921824, disagreement: 0.000740
+[20:59:37.261] iter 1600: loss: 1.395826, model1_loss: 0.646752, model2_loss: 0.580001, disagreement: 0.000897
+[21:00:11.483] iter 1650: loss: 1.484993, model1_loss: 0.526991, model2_loss: 0.772391, disagreement: 0.000647
+[21:00:45.185] iter 1700: loss: 2.860384, model1_loss: 1.187798, model2_loss: 1.434968, disagreement: 0.000389
+[21:01:16.927] iter 1750: loss: 1.667148, model1_loss: 0.726274, model2_loss: 0.792068, disagreement: 0.000445
+[21:01:50.966] iter 1800: loss: 2.004534, model1_loss: 0.699849, model2_loss: 1.106856, disagreement: 0.000185
+[21:02:22.362] iter 1850: loss: 1.700217, model1_loss: 0.635658, model2_loss: 0.925390, disagreement: 0.000536
+[21:02:56.026] iter 1900: loss: 1.506252, model1_loss: 0.586986, model2_loss: 0.770547, disagreement: 0.000802
+[21:03:27.677] iter 1950: loss: 1.568177, model1_loss: 0.775038, model2_loss: 0.693998, disagreement: 0.001481
+[21:04:01.926] iter 2000: loss: 1.775447, model1_loss: 0.786312, model2_loss: 0.864248, disagreement: 0.000267
+[21:04:28.307] iteration 2000 : model1_mean_dice : 0.849696
+[21:04:53.831] iteration 2000 : model2_mean_dice : 0.815678
+[21:05:26.927] iter 2050: loss: 2.014533, model1_loss: 0.865898, model2_loss: 0.986223, disagreement: 0.000234
+[21:05:58.691] iter 2100: loss: 1.541738, model1_loss: 0.686469, model2_loss: 0.705147, disagreement: 0.000157
+[21:06:32.752] iter 2150: loss: 1.823306, model1_loss: 0.764343, model2_loss: 0.905538, disagreement: 0.000407
+[21:07:03.968] iter 2200: loss: 0.979700, model1_loss: 0.399309, model2_loss: 0.440564, disagreement: 0.000972
+[21:07:37.985] iter 2250: loss: 1.615747, model1_loss: 0.722161, model2_loss: 0.714082, disagreement: 0.000516
+[21:08:09.524] iter 2300: loss: 2.375540, model1_loss: 1.057140, model2_loss: 1.200791, disagreement: 0.000552
+[21:08:43.902] iter 2350: loss: 1.757093, model1_loss: 0.789582, model2_loss: 0.821217, disagreement: 0.000623
+[21:09:14.938] iter 2400: loss: 1.618774, model1_loss: 0.693533, model2_loss: 0.777539, disagreement: 0.000050
+[21:09:49.201] iter 2450: loss: 1.029279, model1_loss: 0.388774, model2_loss: 0.486360, disagreement: 0.000189
+[21:10:22.872] iter 2500: loss: 1.351469, model1_loss: 0.534655, model2_loss: 0.691919, disagreement: 0.000225
+[21:11:14.831] iteration 2500 : model2_mean_dice : 0.833882
+[21:11:45.227] iter 2550: loss: 1.223721, model1_loss: 0.465654, model2_loss: 0.637503, disagreement: 0.000347
+[21:12:19.244] iter 2600: loss: 1.706903, model1_loss: 0.695850, model2_loss: 0.802403, disagreement: 0.000414
+[21:12:50.936] iter 2650: loss: 1.087950, model1_loss: 0.479716, model2_loss: 0.467642, disagreement: 0.000312
+[21:13:24.571] iter 2700: loss: 1.458815, model1_loss: 0.588748, model2_loss: 0.680088, disagreement: 0.001751
+[21:13:55.926] iter 2750: loss: 1.698901, model1_loss: 0.544158, model2_loss: 1.031038, disagreement: 0.000584
+[21:14:30.118] iter 2800: loss: 2.053272, model1_loss: 0.701630, model2_loss: 1.141405, disagreement: 0.001051
+[21:15:03.587] iter 2850: loss: 1.751635, model1_loss: 0.799920, model2_loss: 0.816187, disagreement: 0.002820
+[21:15:35.358] iter 2900: loss: 0.888888, model1_loss: 0.375580, model2_loss: 0.407454, disagreement: 0.000904
+[21:16:09.343] iter 2950: loss: 1.465472, model1_loss: 0.617588, model2_loss: 0.723435, disagreement: 0.000399
+[21:16:40.537] iter 3000: loss: 1.039711, model1_loss: 0.436148, model2_loss: 0.487884, disagreement: 0.000280
+[21:17:07.191] iteration 3000 : model1_mean_dice : 0.869735
+[21:17:32.668] iteration 3000 : model2_mean_dice : 0.849230
+[21:18:06.510] iter 3050: loss: 1.186662, model1_loss: 0.521652, model2_loss: 0.547800, disagreement: 0.000222
+[21:18:37.997] iter 3100: loss: 1.107913, model1_loss: 0.513358, model2_loss: 0.481504, disagreement: 0.000583
+[21:19:12.165] iter 3150: loss: 1.366683, model1_loss: 0.567078, model2_loss: 0.648984, disagreement: 0.000350
+[21:19:43.203] iter 3200: loss: 1.404829, model1_loss: 0.630962, model2_loss: 0.641251, disagreement: 0.000628
+[21:20:17.760] iter 3250: loss: 2.513223, model1_loss: 1.035320, model2_loss: 1.342549, disagreement: 0.000312
+[21:20:51.401] iter 3300: loss: 0.975022, model1_loss: 0.461480, model2_loss: 0.402922, disagreement: 0.000334
+[21:21:23.223] iter 3350: loss: 1.780236, model1_loss: 0.513800, model2_loss: 1.143279, disagreement: 0.000352
+[21:21:57.252] iter 3400: loss: 1.118368, model1_loss: 0.531763, model2_loss: 0.479824, disagreement: 0.000930
+[21:22:28.808] iter 3450: loss: 1.394473, model1_loss: 0.555921, model2_loss: 0.597896, disagreement: 0.000319
+[21:23:02.566] iter 3500: loss: 1.356043, model1_loss: 0.633938, model2_loss: 0.626869, disagreement: 0.001111
+[21:24:25.471] iter 3550: loss: 1.178377, model1_loss: 0.500089, model2_loss: 0.588141, disagreement: 0.000439
+[21:24:59.569] iter 3600: loss: 1.393752, model1_loss: 0.663732, model2_loss: 0.598159, disagreement: 0.000274
+[21:25:33.181] iter 3650: loss: 0.971337, model1_loss: 0.405106, model2_loss: 0.435515, disagreement: 0.000198
+[21:26:04.837] iter 3700: loss: 0.983830, model1_loss: 0.394616, model2_loss: 0.480154, disagreement: 0.000182
+[21:26:38.905] iter 3750: loss: 2.808565, model1_loss: 0.937185, model2_loss: 1.783265, disagreement: 0.000272
+[21:27:10.287] iter 3800: loss: 0.863128, model1_loss: 0.321028, model2_loss: 0.401527, disagreement: 0.000129
+[21:27:44.250] iter 3850: loss: 0.965049, model1_loss: 0.367569, model2_loss: 0.447865, disagreement: 0.000198
+[21:28:15.814] iter 3900: loss: 1.507045, model1_loss: 0.791690, model2_loss: 0.609166, disagreement: 0.000498
+[21:28:49.964] iter 3950: loss: 0.895706, model1_loss: 0.395734, model2_loss: 0.359842, disagreement: 0.000750
+[21:29:20.990] iter 4000: loss: 1.284965, model1_loss: 0.507719, model2_loss: 0.579862, disagreement: 0.000456
+[21:30:45.817] iter 4050: loss: 1.363636, model1_loss: 0.595916, model2_loss: 0.641604, disagreement: 0.000240
+[21:31:19.353] iter 4100: loss: 0.933598, model1_loss: 0.379210, model2_loss: 0.443880, disagreement: 0.000144
+[21:31:51.124] iter 4150: loss: 0.759263, model1_loss: 0.307653, model2_loss: 0.339417, disagreement: 0.000223
+[21:32:25.249] iter 4200: loss: 1.169217, model1_loss: 0.493022, model2_loss: 0.511544, disagreement: 0.000198
+[21:32:56.777] iter 4250: loss: 1.057603, model1_loss: 0.413293, model2_loss: 0.517360, disagreement: 0.000276
+[21:33:30.553] iter 4300: loss: 1.141237, model1_loss: 0.477461, model2_loss: 0.553553, disagreement: 0.000461
+[21:34:02.207] iter 4350: loss: 1.059269, model1_loss: 0.392675, model2_loss: 0.549238, disagreement: 0.000886
+[21:34:36.331] iter 4400: loss: 1.675837, model1_loss: 0.591721, model2_loss: 0.980715, disagreement: 0.000216
+[21:35:09.765] iter 4450: loss: 1.537250, model1_loss: 0.726590, model2_loss: 0.727210, disagreement: 0.001549
+[21:35:41.595] iter 4500: loss: 0.746962, model1_loss: 0.285999, model2_loss: 0.335853, disagreement: 0.000347
+[21:36:07.775] iteration 4500 : model1_mean_dice : 0.870528
+[21:37:06.543] iter 4550: loss: 1.351028, model1_loss: 0.626983, model2_loss: 0.608713, disagreement: 0.000331
+[21:37:37.740] iter 4600: loss: 1.536723, model1_loss: 0.583030, model2_loss: 0.766271, disagreement: 0.000291
+[21:38:11.794] iter 4650: loss: 1.251283, model1_loss: 0.470848, model2_loss: 0.642243, disagreement: 0.000311
+[21:38:43.344] iter 4700: loss: 1.131091, model1_loss: 0.530942, model2_loss: 0.514036, disagreement: 0.000349
+[21:39:17.517] iter 4750: loss: 1.205266, model1_loss: 0.566247, model2_loss: 0.542814, disagreement: 0.000727
+[21:39:48.554] iter 4800: loss: 0.824228, model1_loss: 0.321337, model2_loss: 0.390576, disagreement: 0.000293
+[21:40:22.854] iter 4850: loss: 1.518823, model1_loss: 0.639128, model2_loss: 0.787975, disagreement: 0.000226
+[21:40:56.292] iter 4900: loss: 0.799931, model1_loss: 0.359110, model2_loss: 0.347098, disagreement: 0.000454
+[21:41:27.956] iter 4950: loss: 0.906705, model1_loss: 0.453263, model2_loss: 0.373178, disagreement: 0.000321
+[21:42:01.870] iter 5000: loss: 1.028492, model1_loss: 0.372670, model2_loss: 0.539075, disagreement: 0.000453
+[21:42:28.739] iteration 5000 : model1_mean_dice : 0.875494
+[21:42:53.993] iteration 5000 : model2_mean_dice : 0.855043
+[21:43:24.709] iter 5050: loss: 1.244076, model1_loss: 0.564278, model2_loss: 0.568705, disagreement: 0.000307
+[21:43:58.531] iter 5100: loss: 1.169313, model1_loss: 0.584054, model2_loss: 0.495035, disagreement: 0.000191
+[21:44:30.035] iter 5150: loss: 1.040733, model1_loss: 0.421051, model2_loss: 0.531563, disagreement: 0.000318
+[21:45:04.144] iter 5200: loss: 1.362104, model1_loss: 0.604822, model2_loss: 0.512937, disagreement: 0.000387
+[21:45:37.877] iter 5250: loss: 1.074385, model1_loss: 0.441446, model2_loss: 0.396817, disagreement: 0.000339
+[21:46:09.626] iter 5300: loss: 1.301155, model1_loss: 0.615989, model2_loss: 0.574376, disagreement: 0.000173
+[21:46:43.551] iter 5350: loss: 1.112489, model1_loss: 0.589169, model2_loss: 0.442640, disagreement: 0.000231
+[21:47:14.803] iter 5400: loss: 1.116455, model1_loss: 0.449104, model2_loss: 0.475383, disagreement: 0.000195
+[21:47:48.647] iter 5450: loss: 1.103367, model1_loss: 0.448773, model2_loss: 0.518367, disagreement: 0.000345
+[21:48:20.088] iter 5500: loss: 1.153350, model1_loss: 0.447971, model2_loss: 0.619741, disagreement: 0.000460
+[21:49:10.620] iteration 5500 : model2_mean_dice : 0.868429
+[21:49:44.790] iter 5550: loss: 0.651110, model1_loss: 0.276189, model2_loss: 0.275668, disagreement: 0.000349
+[21:50:15.888] iter 5600: loss: 0.871188, model1_loss: 0.296232, model2_loss: 0.440632, disagreement: 0.000366
+[21:50:50.113] iter 5650: loss: 1.151471, model1_loss: 0.497794, model2_loss: 0.517334, disagreement: 0.000301
+[21:51:23.548] iter 5700: loss: 0.959940, model1_loss: 0.433072, model2_loss: 0.433565, disagreement: 0.000133
+[21:51:55.316] iter 5750: loss: 1.208956, model1_loss: 0.601275, model2_loss: 0.503884, disagreement: 0.000241
+[21:52:29.336] iter 5800: loss: 1.332680, model1_loss: 0.633191, model2_loss: 0.609804, disagreement: 0.000522
+[21:53:00.706] iter 5850: loss: 1.348001, model1_loss: 0.640160, model2_loss: 0.614714, disagreement: 0.000176
+[21:53:34.434] iter 5900: loss: 1.293153, model1_loss: 0.627160, model2_loss: 0.530105, disagreement: 0.000414
+[21:54:05.996] iter 5950: loss: 0.880461, model1_loss: 0.415498, model2_loss: 0.397012, disagreement: 0.000479
+[21:54:40.185] iter 6000: loss: 0.720360, model1_loss: 0.307160, model2_loss: 0.292922, disagreement: 0.000331
+[21:55:06.461] iteration 6000 : model1_mean_dice : 0.876262
+[21:55:31.869] iteration 6000 : model2_mean_dice : 0.877556
+[21:56:04.909] iter 6050: loss: 1.257427, model1_loss: 0.532455, model2_loss: 0.605642, disagreement: 0.000605
+[21:56:36.640] iter 6100: loss: 1.216093, model1_loss: 0.571065, model2_loss: 0.515344, disagreement: 0.000288
+[21:57:10.742] iter 6150: loss: 0.650522, model1_loss: 0.269227, model2_loss: 0.293521, disagreement: 0.000719
+[21:57:42.034] iter 6200: loss: 0.832677, model1_loss: 0.338816, model2_loss: 0.354062, disagreement: 0.000375
+[21:58:16.116] iter 6250: loss: 1.067489, model1_loss: 0.450280, model2_loss: 0.467718, disagreement: 0.000611
+[21:58:47.696] iter 6300: loss: 0.943204, model1_loss: 0.409674, model2_loss: 0.452356, disagreement: 0.000496
+[21:59:21.934] iter 6350: loss: 1.246561, model1_loss: 0.659535, model2_loss: 0.484224, disagreement: 0.000157
+[21:59:52.958] iter 6400: loss: 0.872548, model1_loss: 0.368358, model2_loss: 0.397754, disagreement: 0.000098
+[22:00:27.088] iter 6450: loss: 1.025915, model1_loss: 0.505056, model2_loss: 0.417305, disagreement: 0.000383
+[22:01:00.486] iter 6500: loss: 0.807949, model1_loss: 0.333570, model2_loss: 0.383137, disagreement: 0.000218
+[22:02:23.416] iter 6550: loss: 0.791589, model1_loss: 0.319039, model2_loss: 0.360216, disagreement: 0.000169
+[22:02:57.493] iter 6600: loss: 1.051732, model1_loss: 0.474528, model2_loss: 0.454732, disagreement: 0.000371
+[22:03:29.064] iter 6650: loss: 1.065534, model1_loss: 0.427774, model2_loss: 0.524331, disagreement: 0.000218
+[22:04:02.828] iter 6700: loss: 1.195292, model1_loss: 0.478731, model2_loss: 0.569648, disagreement: 0.000393
+[22:04:34.241] iter 6750: loss: 1.207944, model1_loss: 0.559963, model2_loss: 0.556898, disagreement: 0.000588
+[22:05:08.425] iter 6800: loss: 0.946504, model1_loss: 0.384443, model2_loss: 0.471698, disagreement: 0.000222
+[22:05:42.109] iter 6850: loss: 1.188743, model1_loss: 0.494458, model2_loss: 0.573494, disagreement: 0.000678
+[22:06:13.862] iter 6900: loss: 0.836376, model1_loss: 0.356694, model2_loss: 0.367276, disagreement: 0.000144
+[22:06:47.973] iter 6950: loss: 0.480431, model1_loss: 0.184526, model2_loss: 0.207685, disagreement: 0.000156
+[22:07:19.195] iter 7000: loss: 0.884786, model1_loss: 0.422886, model2_loss: 0.354970, disagreement: 0.000101
+[22:07:45.696] iteration 7000 : model1_mean_dice : 0.891860
+[22:08:10.971] iteration 7000 : model2_mean_dice : 0.897222
+[22:08:44.605] iter 7050: loss: 1.075923, model1_loss: 0.356334, model2_loss: 0.613425, disagreement: 0.000278
+[22:09:16.223] iter 7100: loss: 0.865479, model1_loss: 0.367175, model2_loss: 0.401883, disagreement: 0.000441
+[22:09:50.329] iter 7150: loss: 0.754090, model1_loss: 0.300957, model2_loss: 0.315642, disagreement: 0.000242
+[22:10:21.474] iter 7200: loss: 0.727819, model1_loss: 0.323636, model2_loss: 0.309481, disagreement: 0.000101
+[22:10:55.714] iter 7250: loss: 1.328615, model1_loss: 0.551237, model2_loss: 0.645493, disagreement: 0.000737
+[22:11:29.243] iter 7300: loss: 0.832854, model1_loss: 0.344947, model2_loss: 0.401979, disagreement: 0.000303
+[22:12:01.019] iter 7350: loss: 0.972492, model1_loss: 0.410404, model2_loss: 0.482762, disagreement: 0.000259
+[22:12:34.978] iter 7400: loss: 1.177400, model1_loss: 0.595987, model2_loss: 0.439096, disagreement: 0.000473
+[22:13:06.559] iter 7450: loss: 0.723333, model1_loss: 0.294251, model2_loss: 0.324561, disagreement: 0.000221
+[22:13:40.373] iter 7500: loss: 0.945418, model1_loss: 0.404894, model2_loss: 0.437300, disagreement: 0.000378
+[22:15:02.802] iter 7550: loss: 0.709433, model1_loss: 0.302651, model2_loss: 0.334601, disagreement: 0.000155
+[22:15:37.151] iter 7600: loss: 1.019377, model1_loss: 0.447748, model2_loss: 0.494075, disagreement: 0.000346
+[22:16:10.731] iter 7650: loss: 1.158094, model1_loss: 0.419121, model2_loss: 0.636379, disagreement: 0.000188
+[22:16:42.497] iter 7700: loss: 0.760590, model1_loss: 0.264120, model2_loss: 0.373298, disagreement: 0.000200
+[22:17:16.597] iter 7750: loss: 0.584884, model1_loss: 0.234504, model2_loss: 0.251001, disagreement: 0.000251
+[22:17:47.800] iter 7800: loss: 0.801382, model1_loss: 0.314056, model2_loss: 0.395377, disagreement: 0.000139
+[22:18:21.933] iter 7850: loss: 0.870548, model1_loss: 0.340374, model2_loss: 0.437321, disagreement: 0.001347
+[22:18:53.455] iter 7900: loss: 0.882155, model1_loss: 0.359423, model2_loss: 0.430730, disagreement: 0.000308
+[22:19:27.486] iter 7950: loss: 0.956461, model1_loss: 0.322205, model2_loss: 0.556210, disagreement: 0.000457
+[22:19:58.582] iter 8000: loss: 0.797084, model1_loss: 0.294149, model2_loss: 0.420074, disagreement: 0.000167
+[22:21:23.657] iter 8050: loss: 1.014362, model1_loss: 0.337133, model2_loss: 0.576792, disagreement: 0.000215
+[22:21:57.417] iter 8100: loss: 1.739657, model1_loss: 0.629177, model2_loss: 1.033639, disagreement: 0.000098
+[22:22:29.300] iter 8150: loss: 0.808295, model1_loss: 0.358285, model2_loss: 0.387228, disagreement: 0.000334
+[22:23:03.330] iter 8200: loss: 1.011560, model1_loss: 0.511824, model2_loss: 0.420173, disagreement: 0.000448
+[22:23:34.894] iter 8250: loss: 0.997147, model1_loss: 0.412389, model2_loss: 0.466426, disagreement: 0.000824
+[22:24:08.577] iter 8300: loss: 0.914880, model1_loss: 0.372989, model2_loss: 0.456396, disagreement: 0.000278
+[22:24:40.134] iter 8350: loss: 0.641868, model1_loss: 0.261566, model2_loss: 0.312480, disagreement: 0.000680
+[22:25:14.384] iter 8400: loss: 0.889913, model1_loss: 0.381358, model2_loss: 0.400719, disagreement: 0.000228
+[22:25:47.815] iter 8450: loss: 1.154455, model1_loss: 0.514214, model2_loss: 0.544357, disagreement: 0.000432
+[22:26:19.647] iter 8500: loss: 0.739032, model1_loss: 0.355530, model2_loss: 0.300423, disagreement: 0.000208
+[22:27:45.585] iter 8550: loss: 0.677595, model1_loss: 0.281781, model2_loss: 0.323931, disagreement: 0.000208
+[22:28:17.002] iter 8600: loss: 0.565720, model1_loss: 0.238907, model2_loss: 0.248159, disagreement: 0.000210
+[22:28:51.172] iter 8650: loss: 0.803134, model1_loss: 0.329873, model2_loss: 0.367454, disagreement: 0.000407
+[22:29:22.676] iter 8700: loss: 0.945157, model1_loss: 0.475329, model2_loss: 0.379026, disagreement: 0.000670
+[22:29:56.681] iter 8750: loss: 0.727561, model1_loss: 0.280401, model2_loss: 0.361615, disagreement: 0.000414
+[22:30:27.811] iter 8800: loss: 1.211919, model1_loss: 0.485752, model2_loss: 0.632942, disagreement: 0.000202
+[22:31:02.004] iter 8850: loss: 0.982102, model1_loss: 0.363295, model2_loss: 0.500463, disagreement: 0.000172
+[22:31:35.486] iter 8900: loss: 0.882900, model1_loss: 0.388473, model2_loss: 0.407115, disagreement: 0.000175
+[22:32:07.372] iter 8950: loss: 0.855635, model1_loss: 0.417484, model2_loss: 0.334516, disagreement: 0.000475
+[22:32:41.414] iter 9000: loss: 0.791744, model1_loss: 0.306601, model2_loss: 0.381969, disagreement: 0.000271
+[22:33:08.237] iteration 9000 : model1_mean_dice : 0.904475
+[22:34:04.282] iter 9050: loss: 0.567367, model1_loss: 0.222134, model2_loss: 0.268296, disagreement: 0.000140
+[22:34:38.031] iter 9100: loss: 0.750038, model1_loss: 0.340675, model2_loss: 0.329146, disagreement: 0.000402
+[22:35:09.547] iter 9150: loss: 0.742293, model1_loss: 0.299002, model2_loss: 0.357537, disagreement: 0.000297
+[22:35:43.685] iter 9200: loss: 0.820654, model1_loss: 0.339823, model2_loss: 0.377995, disagreement: 0.000242
+[22:36:17.347] iter 9250: loss: 0.692920, model1_loss: 0.269419, model2_loss: 0.309608, disagreement: 0.000165
+[22:36:49.164] iter 9300: loss: 1.253257, model1_loss: 0.376772, model2_loss: 0.800099, disagreement: 0.000211
+[22:37:23.364] iter 9350: loss: 1.035409, model1_loss: 0.485214, model2_loss: 0.483430, disagreement: 0.000835
+[22:37:54.649] iter 9400: loss: 0.917957, model1_loss: 0.396625, model2_loss: 0.377588, disagreement: 0.000331
+[22:38:28.690] iter 9450: loss: 0.670461, model1_loss: 0.220464, model2_loss: 0.340884, disagreement: 0.000120
+[22:39:00.268] iter 9500: loss: 0.989295, model1_loss: 0.359657, model2_loss: 0.546484, disagreement: 0.000526
+[22:40:25.780] iter 9550: loss: 0.567455, model1_loss: 0.224980, model2_loss: 0.242758, disagreement: 0.000427
+[22:40:56.913] iter 9600: loss: 0.865031, model1_loss: 0.363282, model2_loss: 0.415634, disagreement: 0.000145
+[22:41:31.176] iter 9650: loss: 1.034292, model1_loss: 0.367860, model2_loss: 0.574673, disagreement: 0.000150
+[22:42:04.633] iter 9700: loss: 1.099004, model1_loss: 0.545212, model2_loss: 0.457819, disagreement: 0.000236
+[22:42:36.518] iter 9750: loss: 0.704611, model1_loss: 0.328925, model2_loss: 0.298565, disagreement: 0.000273
+[22:43:10.549] iter 9800: loss: 0.668734, model1_loss: 0.262010, model2_loss: 0.334688, disagreement: 0.000180
+[22:43:42.110] iter 9850: loss: 0.909142, model1_loss: 0.380941, model2_loss: 0.392249, disagreement: 0.000209
+[22:44:15.787] iter 9900: loss: 0.780228, model1_loss: 0.290554, model2_loss: 0.354041, disagreement: 0.000254
+[22:44:47.223] iter 9950: loss: 0.639265, model1_loss: 0.262439, model2_loss: 0.313230, disagreement: 0.000241
+[22:45:21.385] iter 10000: loss: 0.565608, model1_loss: 0.220729, model2_loss: 0.260987, disagreement: 0.000278
+[22:46:47.309] iter 10050: loss: 0.870214, model1_loss: 0.368935, model2_loss: 0.387561, disagreement: 0.000205
+[22:47:19.043] iter 10100: loss: 0.734865, model1_loss: 0.356883, model2_loss: 0.292378, disagreement: 0.000183
+[22:47:53.230] iter 10150: loss: 0.654856, model1_loss: 0.237966, model2_loss: 0.331940, disagreement: 0.000257
+[22:48:24.561] iter 10200: loss: 0.640932, model1_loss: 0.194664, model2_loss: 0.289442, disagreement: 0.000274
+[22:48:58.661] iter 10250: loss: 1.074861, model1_loss: 0.460375, model2_loss: 0.526046, disagreement: 0.000215
+[22:49:30.271] iter 10300: loss: 0.726794, model1_loss: 0.307525, model2_loss: 0.318950, disagreement: 0.000244
+[22:50:04.521] iter 10350: loss: 0.812731, model1_loss: 0.267680, model2_loss: 0.440278, disagreement: 0.000212
+[22:50:35.551] iter 10400: loss: 0.838196, model1_loss: 0.451341, model2_loss: 0.282922, disagreement: 0.000156
+[22:51:09.874] iter 10450: loss: 0.704684, model1_loss: 0.307142, model2_loss: 0.298012, disagreement: 0.000224
+[22:51:43.474] iter 10500: loss: 0.663013, model1_loss: 0.286589, model2_loss: 0.299625, disagreement: 0.000175
+[22:53:07.376] iter 10550: loss: 0.699593, model1_loss: 0.290340, model2_loss: 0.302161, disagreement: 0.000176
+[22:53:41.381] iter 10600: loss: 0.798646, model1_loss: 0.355014, model2_loss: 0.321436, disagreement: 0.000292
+[22:54:12.984] iter 10650: loss: 1.133098, model1_loss: 0.456287, model2_loss: 0.585495, disagreement: 0.000157
+[22:54:46.713] iter 10700: loss: 0.969268, model1_loss: 0.556472, model2_loss: 0.329771, disagreement: 0.000286
+[22:55:18.214] iter 10750: loss: 0.882523, model1_loss: 0.388096, model2_loss: 0.402085, disagreement: 0.000471
+[22:55:52.335] iter 10800: loss: 0.743090, model1_loss: 0.334691, model2_loss: 0.310376, disagreement: 0.000255
+[22:56:25.744] iter 10850: loss: 1.288335, model1_loss: 0.645146, model2_loss: 0.550056, disagreement: 0.000540
+[22:56:57.705] iter 10900: loss: 0.902463, model1_loss: 0.474152, model2_loss: 0.336402, disagreement: 0.000262
+[22:57:31.769] iter 10950: loss: 0.530523, model1_loss: 0.212824, model2_loss: 0.248031, disagreement: 0.000402
+[22:58:02.897] iter 11000: loss: 0.649938, model1_loss: 0.268006, model2_loss: 0.262556, disagreement: 0.000346
+[22:58:54.881] iteration 11000 : model2_mean_dice : 0.904067
+[22:59:28.542] iter 11050: loss: 0.921349, model1_loss: 0.436877, model2_loss: 0.378273, disagreement: 0.000361
+[23:00:00.108] iter 11100: loss: 0.593936, model1_loss: 0.249281, model2_loss: 0.277585, disagreement: 0.000663
+[23:00:34.082] iter 11150: loss: 0.731314, model1_loss: 0.319990, model2_loss: 0.337220, disagreement: 0.000189
+[23:01:05.186] iter 11200: loss: 0.499020, model1_loss: 0.197720, model2_loss: 0.220934, disagreement: 0.000199
+[23:01:39.371] iter 11250: loss: 0.572125, model1_loss: 0.236852, model2_loss: 0.244276, disagreement: 0.000184
+[23:02:12.921] iter 11300: loss: 0.480863, model1_loss: 0.212651, model2_loss: 0.196142, disagreement: 0.000226
+[23:02:44.732] iter 11350: loss: 0.470463, model1_loss: 0.212515, model2_loss: 0.199191, disagreement: 0.000531
+[23:03:19.062] iter 11400: loss: 0.824246, model1_loss: 0.374420, model2_loss: 0.371106, disagreement: 0.000363
+[23:03:50.562] iter 11450: loss: 0.977864, model1_loss: 0.435837, model2_loss: 0.451959, disagreement: 0.000153
+[23:04:24.300] iter 11500: loss: 0.654162, model1_loss: 0.252481, model2_loss: 0.333184, disagreement: 0.000198
+[23:05:16.135] iteration 11500 : model2_mean_dice : 0.905326
+[23:05:46.678] iter 11550: loss: 0.549763, model1_loss: 0.229669, model2_loss: 0.225940, disagreement: 0.000279
+[23:06:20.848] iter 11600: loss: 0.962359, model1_loss: 0.391788, model2_loss: 0.441040, disagreement: 0.000590
+[23:06:54.382] iter 11650: loss: 0.575316, model1_loss: 0.245275, model2_loss: 0.249404, disagreement: 0.000328
+[23:07:26.247] iter 11700: loss: 0.822654, model1_loss: 0.379134, model2_loss: 0.348424, disagreement: 0.000149
+[23:08:00.323] iter 11750: loss: 0.831322, model1_loss: 0.376286, model2_loss: 0.377924, disagreement: 0.000198
+[23:08:31.569] iter 11800: loss: 0.978467, model1_loss: 0.385777, model2_loss: 0.497662, disagreement: 0.000226
+[23:09:05.598] iter 11850: loss: 2.372991, model1_loss: 1.030966, model2_loss: 1.263868, disagreement: 0.000404
+[23:09:37.069] iter 11900: loss: 0.903804, model1_loss: 0.355620, model2_loss: 0.459874, disagreement: 0.000386
+[23:10:11.249] iter 11950: loss: 0.569680, model1_loss: 0.227697, model2_loss: 0.267860, disagreement: 0.000568
+[23:10:42.393] iter 12000: loss: 0.505223, model1_loss: 0.184419, model2_loss: 0.217457, disagreement: 0.000299
+[23:12:07.724] iter 12050: loss: 0.754963, model1_loss: 0.263098, model2_loss: 0.392369, disagreement: 0.000120
+[23:12:41.359] iter 12100: loss: 0.730001, model1_loss: 0.358028, model2_loss: 0.280423, disagreement: 0.000212
+[23:13:13.114] iter 12150: loss: 0.757842, model1_loss: 0.345759, model2_loss: 0.319980, disagreement: 0.000259
+[23:13:47.112] iter 12200: loss: 0.525097, model1_loss: 0.214276, model2_loss: 0.212791, disagreement: 0.000290
+[23:14:18.741] iter 12250: loss: 0.553914, model1_loss: 0.229222, model2_loss: 0.248204, disagreement: 0.000780
+[23:14:52.382] iter 12300: loss: 0.738395, model1_loss: 0.365943, model2_loss: 0.301261, disagreement: 0.000528
+[23:15:23.824] iter 12350: loss: 0.594932, model1_loss: 0.262818, model2_loss: 0.260363, disagreement: 0.000410
+[23:15:57.898] iter 12400: loss: 0.685811, model1_loss: 0.262356, model2_loss: 0.337639, disagreement: 0.000214
+[23:16:31.456] iter 12450: loss: 0.630926, model1_loss: 0.265642, model2_loss: 0.286380, disagreement: 0.000111
+[23:17:03.149] iter 12500: loss: 0.677295, model1_loss: 0.345946, model2_loss: 0.256368, disagreement: 0.000234
+[23:18:29.359] iter 12550: loss: 0.483283, model1_loss: 0.188484, model2_loss: 0.213994, disagreement: 0.000212
+[23:19:00.631] iter 12600: loss: 0.614009, model1_loss: 0.278699, model2_loss: 0.252295, disagreement: 0.000348
+[23:19:34.670] iter 12650: loss: 0.878674, model1_loss: 0.337496, model2_loss: 0.455249, disagreement: 0.000244
+[23:20:06.047] iter 12700: loss: 0.706749, model1_loss: 0.312082, model2_loss: 0.320325, disagreement: 0.000617
+[23:20:40.187] iter 12750: loss: 0.537949, model1_loss: 0.221635, model2_loss: 0.241662, disagreement: 0.000294
+[23:21:11.273] iter 12800: loss: 0.789144, model1_loss: 0.340645, model2_loss: 0.360397, disagreement: 0.000170
+[23:21:45.523] iter 12850: loss: 0.549228, model1_loss: 0.216318, model2_loss: 0.266221, disagreement: 0.000159
+[23:22:18.950] iter 12900: loss: 0.444158, model1_loss: 0.185872, model2_loss: 0.191617, disagreement: 0.000214
+[23:22:50.626] iter 12950: loss: 0.504688, model1_loss: 0.190455, model2_loss: 0.249974, disagreement: 0.000201
+[23:23:24.700] iter 13000: loss: 0.616026, model1_loss: 0.275819, model2_loss: 0.271120, disagreement: 0.000767
+[23:24:16.809] iteration 13000 : model2_mean_dice : 0.907638
+[23:24:47.370] iter 13050: loss: 0.804603, model1_loss: 0.378158, model2_loss: 0.346186, disagreement: 0.000260
+[23:25:21.161] iter 13100: loss: 1.004004, model1_loss: 0.407702, model2_loss: 0.381047, disagreement: 0.000493
+[23:25:52.704] iter 13150: loss: 0.637894, model1_loss: 0.264619, model2_loss: 0.272288, disagreement: 0.000255
+[23:26:26.925] iter 13200: loss: 0.563719, model1_loss: 0.216293, model2_loss: 0.263752, disagreement: 0.000465
+[23:27:00.500] iter 13250: loss: 1.067944, model1_loss: 0.478212, model2_loss: 0.432582, disagreement: 0.000375
+[23:27:32.350] iter 13300: loss: 0.554015, model1_loss: 0.243320, model2_loss: 0.237763, disagreement: 0.000227
+[23:28:06.372] iter 13350: loss: 0.562385, model1_loss: 0.224400, model2_loss: 0.271994, disagreement: 0.000118
+[23:28:37.531] iter 13400: loss: 0.520202, model1_loss: 0.188260, model2_loss: 0.236010, disagreement: 0.000240
+[23:29:11.701] iter 13450: loss: 0.748353, model1_loss: 0.312836, model2_loss: 0.354272, disagreement: 0.000296
+[23:29:43.136] iter 13500: loss: 0.609328, model1_loss: 0.258847, model2_loss: 0.285189, disagreement: 0.000472
+[23:31:07.946] iter 13550: loss: 0.737387, model1_loss: 0.324492, model2_loss: 0.326123, disagreement: 0.000193
+[23:31:39.054] iter 13600: loss: 0.665135, model1_loss: 0.268044, model2_loss: 0.309458, disagreement: 0.000146
+[23:32:13.312] iter 13650: loss: 0.841795, model1_loss: 0.303590, model2_loss: 0.423599, disagreement: 0.000170
+[23:32:46.909] iter 13700: loss: 0.848242, model1_loss: 0.424475, model2_loss: 0.345420, disagreement: 0.000335
+[23:33:18.637] iter 13750: loss: 0.733829, model1_loss: 0.282452, model2_loss: 0.389358, disagreement: 0.000431
+[23:33:52.532] iter 13800: loss: 0.905751, model1_loss: 0.417993, model2_loss: 0.380453, disagreement: 0.000207
+[23:34:24.094] iter 13850: loss: 0.780190, model1_loss: 0.351188, model2_loss: 0.347559, disagreement: 0.000196
+[23:34:57.759] iter 13900: loss: 1.051003, model1_loss: 0.390178, model2_loss: 0.562520, disagreement: 0.000211
+[23:35:29.532] iter 13950: loss: 0.747897, model1_loss: 0.346492, model2_loss: 0.333134, disagreement: 0.000373
+[23:36:03.712] iter 14000: loss: 0.837085, model1_loss: 0.369332, model2_loss: 0.377058, disagreement: 0.000215
+[23:37:29.018] iter 14050: loss: 0.676541, model1_loss: 0.280700, model2_loss: 0.333564, disagreement: 0.000165
+[23:38:00.758] iter 14100: loss: 0.752071, model1_loss: 0.327350, model2_loss: 0.349159, disagreement: 0.000304
+[23:38:34.825] iter 14150: loss: 0.713093, model1_loss: 0.356420, model2_loss: 0.293498, disagreement: 0.000334
+[23:39:06.145] iter 14200: loss: 0.749587, model1_loss: 0.306932, model2_loss: 0.354547, disagreement: 0.000303
+[23:39:40.183] iter 14250: loss: 0.555954, model1_loss: 0.191621, model2_loss: 0.293469, disagreement: 0.000138
+[23:40:11.788] iter 14300: loss: 0.737092, model1_loss: 0.314255, model2_loss: 0.325085, disagreement: 0.000315
+[23:40:45.858] iter 14350: loss: 0.722400, model1_loss: 0.314865, model2_loss: 0.325593, disagreement: 0.000298
+[23:41:17.106] iter 14400: loss: 0.446001, model1_loss: 0.196267, model2_loss: 0.175006, disagreement: 0.000217
+[23:41:51.326] iter 14450: loss: 0.512578, model1_loss: 0.202555, model2_loss: 0.242860, disagreement: 0.000258
+[23:42:24.784] iter 14500: loss: 0.702016, model1_loss: 0.291657, model2_loss: 0.338557, disagreement: 0.000278
+[23:43:47.827] iter 14550: loss: 0.671483, model1_loss: 0.287634, model2_loss: 0.291052, disagreement: 0.000218
+[23:44:22.069] iter 14600: loss: 0.957054, model1_loss: 0.374482, model2_loss: 0.491661, disagreement: 0.000331
+[23:44:53.663] iter 14650: loss: 0.695442, model1_loss: 0.292670, model2_loss: 0.321702, disagreement: 0.000199
+[23:45:27.983] iter 14700: loss: 1.450755, model1_loss: 0.768864, model2_loss: 0.594508, disagreement: 0.000108
+[23:45:59.211] iter 14750: loss: 0.643243, model1_loss: 0.249144, model2_loss: 0.330228, disagreement: 0.000322
+[23:46:33.361] iter 14800: loss: 0.579381, model1_loss: 0.223916, model2_loss: 0.260730, disagreement: 0.000232
+[23:47:06.978] iter 14850: loss: 0.673545, model1_loss: 0.282114, model2_loss: 0.309297, disagreement: 0.000384
+[23:47:38.547] iter 14900: loss: 0.726817, model1_loss: 0.251794, model2_loss: 0.402829, disagreement: 0.000354
+[23:48:12.537] iter 14950: loss: 0.517065, model1_loss: 0.226961, model2_loss: 0.217210, disagreement: 0.000121
+[23:48:43.791] iter 15000: loss: 0.675815, model1_loss: 0.275196, model2_loss: 0.326322, disagreement: 0.000478
+[23:49:10.091] iteration 15000 : model1_mean_dice : 0.908063
+[23:50:08.848] iter 15050: loss: 0.637908, model1_loss: 0.267954, model2_loss: 0.283837, disagreement: 0.000222
+[23:50:40.265] iter 15100: loss: 0.682702, model1_loss: 0.310378, model2_loss: 0.293773, disagreement: 0.000410
+[23:51:14.413] iter 15150: loss: 0.673566, model1_loss: 0.279637, model2_loss: 0.318842, disagreement: 0.000309
+[23:51:45.469] iter 15200: loss: 0.666409, model1_loss: 0.255644, model2_loss: 0.330732, disagreement: 0.000125
+[23:52:19.638] iter 15250: loss: 0.557425, model1_loss: 0.244161, model2_loss: 0.244850, disagreement: 0.000188
+[23:52:53.334] iter 15300: loss: 0.698868, model1_loss: 0.290555, model2_loss: 0.346202, disagreement: 0.000283
+[23:53:25.065] iter 15350: loss: 0.499974, model1_loss: 0.210486, model2_loss: 0.216357, disagreement: 0.000248
+[23:53:59.095] iter 15400: loss: 0.693212, model1_loss: 0.309633, model2_loss: 0.308450, disagreement: 0.000418
+[23:54:30.756] iter 15450: loss: 0.955777, model1_loss: 0.299978, model2_loss: 0.574247, disagreement: 0.000300
+[23:55:04.698] iter 15500: loss: 0.783521, model1_loss: 0.315125, model2_loss: 0.402610, disagreement: 0.000263
+[23:56:27.253] iter 15550: loss: 0.534785, model1_loss: 0.210844, model2_loss: 0.259257, disagreement: 0.000215
+[23:57:01.449] iter 15600: loss: 0.543618, model1_loss: 0.245589, model2_loss: 0.233054, disagreement: 0.000584
+[23:57:35.046] iter 15650: loss: 0.801665, model1_loss: 0.331288, model2_loss: 0.379084, disagreement: 0.000179
+[23:58:06.859] iter 15700: loss: 0.785907, model1_loss: 0.375535, model2_loss: 0.324956, disagreement: 0.000328
+[23:58:41.093] iter 15750: loss: 0.468107, model1_loss: 0.184050, model2_loss: 0.212957, disagreement: 0.000138
+[23:59:12.415] iter 15800: loss: 0.613099, model1_loss: 0.247558, model2_loss: 0.294607, disagreement: 0.000167
+[23:59:46.360] iter 15850: loss: 0.801264, model1_loss: 0.312780, model2_loss: 0.376815, disagreement: 0.000228
+[00:00:17.964] iter 15900: loss: 0.658498, model1_loss: 0.239434, model2_loss: 0.341864, disagreement: 0.000298
+[00:00:52.141] iter 15950: loss: 0.531720, model1_loss: 0.228847, model2_loss: 0.248192, disagreement: 0.000146
+[00:01:23.315] iter 16000: loss: 0.630834, model1_loss: 0.299118, model2_loss: 0.260173, disagreement: 0.000253
+[00:02:14.500] iteration 16000 : model2_mean_dice : 0.910803
+[00:02:48.812] iter 16050: loss: 0.501589, model1_loss: 0.219032, model2_loss: 0.210677, disagreement: 0.000156
+[00:03:22.297] iter 16100: loss: 1.816353, model1_loss: 1.156860, model2_loss: 0.520563, disagreement: 0.000544
+[00:03:54.122] iter 16150: loss: 0.623455, model1_loss: 0.265763, model2_loss: 0.291608, disagreement: 0.000310
+[00:04:28.032] iter 16200: loss: 0.634101, model1_loss: 0.255885, model2_loss: 0.290217, disagreement: 0.000226
+[00:04:59.758] iter 16250: loss: 0.621132, model1_loss: 0.269104, model2_loss: 0.279864, disagreement: 0.000499
+[00:05:33.469] iter 16300: loss: 0.461085, model1_loss: 0.200964, model2_loss: 0.181163, disagreement: 0.000080
+[00:06:05.058] iter 16350: loss: 0.846981, model1_loss: 0.379281, model2_loss: 0.400301, disagreement: 0.000238
+[00:06:39.130] iter 16400: loss: 0.540990, model1_loss: 0.234122, model2_loss: 0.209665, disagreement: 0.000136
+[00:07:12.651] iter 16450: loss: 0.711606, model1_loss: 0.320321, model2_loss: 0.308816, disagreement: 0.000137
+[00:07:44.501] iter 16500: loss: 0.658552, model1_loss: 0.280744, model2_loss: 0.302127, disagreement: 0.000300
+[00:09:10.167] iter 16550: loss: 0.437366, model1_loss: 0.187679, model2_loss: 0.185511, disagreement: 0.000117
+[00:09:41.424] iter 16600: loss: 0.848805, model1_loss: 0.368106, model2_loss: 0.356229, disagreement: 0.000281
+[00:10:15.774] iter 16650: loss: 0.747292, model1_loss: 0.401282, model2_loss: 0.267654, disagreement: 0.000220
+[00:10:47.386] iter 16700: loss: 1.117483, model1_loss: 0.622794, model2_loss: 0.415292, disagreement: 0.000381
+[00:11:21.639] iter 16750: loss: 0.571292, model1_loss: 0.224304, model2_loss: 0.288752, disagreement: 0.000208
+[00:11:52.643] iter 16800: loss: 0.707183, model1_loss: 0.237295, model2_loss: 0.374161, disagreement: 0.000159
+[00:12:26.885] iter 16850: loss: 0.518970, model1_loss: 0.198030, model2_loss: 0.234477, disagreement: 0.000224
+[00:13:00.482] iter 16900: loss: 0.711375, model1_loss: 0.235117, model2_loss: 0.399486, disagreement: 0.000191
+[00:13:32.322] iter 16950: loss: 0.566244, model1_loss: 0.228970, model2_loss: 0.275513, disagreement: 0.000238
+[00:14:06.394] iter 17000: loss: 0.713669, model1_loss: 0.303263, model2_loss: 0.317112, disagreement: 0.000344
+[00:15:29.306] iter 17050: loss: 0.922075, model1_loss: 0.362578, model2_loss: 0.481403, disagreement: 0.000395
+[00:16:03.011] iter 17100: loss: 1.051866, model1_loss: 0.415160, model2_loss: 0.539659, disagreement: 0.000241
+[00:16:34.532] iter 17150: loss: 0.726011, model1_loss: 0.287991, model2_loss: 0.348580, disagreement: 0.000323
+[00:17:08.664] iter 17200: loss: 0.925374, model1_loss: 0.318400, model2_loss: 0.519539, disagreement: 0.000265
+[00:17:42.178] iter 17250: loss: 0.699539, model1_loss: 0.289853, model2_loss: 0.325337, disagreement: 0.000641
+[00:18:14.068] iter 17300: loss: 0.591848, model1_loss: 0.231470, model2_loss: 0.287515, disagreement: 0.000181
+[00:18:48.242] iter 17350: loss: 0.608593, model1_loss: 0.269804, model2_loss: 0.280000, disagreement: 0.000371
+[00:19:19.472] iter 17400: loss: 0.610156, model1_loss: 0.250958, model2_loss: 0.292939, disagreement: 0.000319
+[00:19:53.511] iter 17450: loss: 0.710941, model1_loss: 0.295051, model2_loss: 0.303677, disagreement: 0.000402
+[00:20:24.988] iter 17500: loss: 1.046016, model1_loss: 0.373549, model2_loss: 0.345091, disagreement: 0.000561
+[00:21:49.653] iter 17550: loss: 0.575756, model1_loss: 0.247067, model2_loss: 0.268741, disagreement: 0.000406
+[00:22:20.867] iter 17600: loss: 0.551117, model1_loss: 0.239392, model2_loss: 0.225764, disagreement: 0.000464
+[00:22:54.972] iter 17650: loss: 0.452467, model1_loss: 0.202777, model2_loss: 0.187499, disagreement: 0.000210
+[00:23:28.619] iter 17700: loss: 0.573497, model1_loss: 0.227466, model2_loss: 0.265571, disagreement: 0.000195
+[00:24:00.504] iter 17750: loss: 0.568100, model1_loss: 0.229456, model2_loss: 0.268508, disagreement: 0.000282
+[00:24:34.287] iter 17800: loss: 0.723763, model1_loss: 0.288835, model2_loss: 0.342009, disagreement: 0.000408
+[00:25:05.873] iter 17850: loss: 0.657869, model1_loss: 0.257006, model2_loss: 0.308613, disagreement: 0.000237
+[00:25:39.649] iter 17900: loss: 0.617455, model1_loss: 0.263049, model2_loss: 0.281691, disagreement: 0.000172
+[00:26:11.067] iter 17950: loss: 0.610410, model1_loss: 0.263818, model2_loss: 0.283611, disagreement: 0.000606
+[00:26:45.261] iter 18000: loss: 0.575693, model1_loss: 0.245307, model2_loss: 0.246368, disagreement: 0.000259
+[00:28:09.816] iter 18050: loss: 0.751387, model1_loss: 0.317319, model2_loss: 0.342752, disagreement: 0.000186
+[00:28:41.578] iter 18100: loss: 0.689382, model1_loss: 0.217670, model2_loss: 0.409763, disagreement: 0.000168
+[00:29:15.660] iter 18150: loss: 0.576214, model1_loss: 0.261102, model2_loss: 0.254252, disagreement: 0.000181
+[00:29:46.988] iter 18200: loss: 0.676415, model1_loss: 0.233489, model2_loss: 0.367012, disagreement: 0.000210
+[00:30:20.948] iter 18250: loss: 0.830472, model1_loss: 0.302712, model2_loss: 0.456518, disagreement: 0.000872
+[00:30:52.511] iter 18300: loss: 1.019554, model1_loss: 0.531943, model2_loss: 0.418324, disagreement: 0.000214
+[00:31:26.626] iter 18350: loss: 0.571725, model1_loss: 0.240414, model2_loss: 0.273743, disagreement: 0.000299
+[00:31:57.614] iter 18400: loss: 0.907397, model1_loss: 0.328190, model2_loss: 0.487156, disagreement: 0.000173
+[00:32:31.772] iter 18450: loss: 0.450288, model1_loss: 0.148083, model2_loss: 0.226200, disagreement: 0.000167
+[00:33:05.316] iter 18500: loss: 0.613075, model1_loss: 0.269912, model2_loss: 0.261500, disagreement: 0.000178
+[00:34:28.198] iter 18550: loss: 0.600314, model1_loss: 0.282880, model2_loss: 0.250352, disagreement: 0.000299
+[00:35:02.309] iter 18600: loss: 0.685949, model1_loss: 0.304747, model2_loss: 0.319837, disagreement: 0.000170
+[00:35:33.876] iter 18650: loss: 0.510273, model1_loss: 0.209901, model2_loss: 0.237795, disagreement: 0.000325
+[00:36:07.619] iter 18700: loss: 0.798774, model1_loss: 0.284020, model2_loss: 0.436058, disagreement: 0.000235
+[00:36:39.051] iter 18750: loss: 0.535982, model1_loss: 0.227223, model2_loss: 0.253394, disagreement: 0.000591
+[00:37:13.253] iter 18800: loss: 0.843410, model1_loss: 0.392693, model2_loss: 0.376179, disagreement: 0.000505
+[00:37:46.812] iter 18850: loss: 0.644717, model1_loss: 0.289377, model2_loss: 0.272274, disagreement: 0.000156
+[00:38:18.642] iter 18900: loss: 0.734886, model1_loss: 0.244228, model2_loss: 0.420489, disagreement: 0.000102
+[00:38:52.590] iter 18950: loss: 0.565428, model1_loss: 0.204316, model2_loss: 0.276810, disagreement: 0.000219
+[00:39:23.899] iter 19000: loss: 0.718902, model1_loss: 0.321290, model2_loss: 0.322949, disagreement: 0.000168
+[00:39:50.382] iteration 19000 : model1_mean_dice : 0.910083
+[00:40:49.304] iter 19050: loss: 0.514225, model1_loss: 0.208052, model2_loss: 0.232074, disagreement: 0.000204
+[00:41:20.815] iter 19100: loss: 0.711316, model1_loss: 0.244307, model2_loss: 0.393644, disagreement: 0.000299
+[00:41:55.019] iter 19150: loss: 0.677874, model1_loss: 0.314236, model2_loss: 0.301232, disagreement: 0.000277
+[00:42:26.081] iter 19200: loss: 0.876351, model1_loss: 0.381154, model2_loss: 0.407323, disagreement: 0.000192
+[00:43:00.262] iter 19250: loss: 0.779970, model1_loss: 0.294845, model2_loss: 0.421387, disagreement: 0.000176
+[00:43:33.882] iter 19300: loss: 0.675642, model1_loss: 0.301552, model2_loss: 0.309691, disagreement: 0.000153
+[00:44:05.809] iter 19350: loss: 0.441705, model1_loss: 0.174021, model2_loss: 0.198902, disagreement: 0.000337
+[00:44:39.768] iter 19400: loss: 0.434462, model1_loss: 0.191105, model2_loss: 0.185779, disagreement: 0.000210
+[00:45:11.379] iter 19450: loss: 0.571287, model1_loss: 0.242217, model2_loss: 0.266042, disagreement: 0.000257
+[00:45:45.120] iter 19500: loss: 0.781392, model1_loss: 0.299856, model2_loss: 0.393646, disagreement: 0.000202
+[00:47:08.444] iter 19550: loss: 0.612374, model1_loss: 0.243672, model2_loss: 0.303307, disagreement: 0.000321
+[00:47:42.684] iter 19600: loss: 0.745145, model1_loss: 0.359275, model2_loss: 0.329638, disagreement: 0.000113
+[00:48:16.303] iter 19650: loss: 0.593430, model1_loss: 0.238541, model2_loss: 0.299714, disagreement: 0.000289
+[00:48:48.144] iter 19700: loss: 0.584366, model1_loss: 0.248577, model2_loss: 0.249946, disagreement: 0.000125
+[00:49:22.263] iter 19750: loss: 0.394095, model1_loss: 0.170265, model2_loss: 0.152088, disagreement: 0.000259
+[00:49:53.572] iter 19800: loss: 0.858387, model1_loss: 0.368057, model2_loss: 0.410173, disagreement: 0.000330
+[00:50:27.658] iter 19850: loss: 0.641950, model1_loss: 0.274520, model2_loss: 0.296895, disagreement: 0.000142
+[00:50:59.301] iter 19900: loss: 0.732911, model1_loss: 0.278083, model2_loss: 0.383650, disagreement: 0.000419
+[00:51:33.402] iter 19950: loss: 0.568659, model1_loss: 0.222253, model2_loss: 0.277920, disagreement: 0.000257
+[00:52:04.359] iter 20000: loss: 0.570559, model1_loss: 0.246448, model2_loss: 0.247275, disagreement: 0.000097
+[00:53:29.120] iter 20050: loss: 0.710777, model1_loss: 0.309459, model2_loss: 0.329949, disagreement: 0.000238
+[00:54:02.827] iter 20100: loss: 1.209970, model1_loss: 0.830022, model2_loss: 0.308656, disagreement: 0.000267
+[00:54:34.545] iter 20150: loss: 0.495950, model1_loss: 0.189654, model2_loss: 0.228000, disagreement: 0.000143
+[00:55:08.779] iter 20200: loss: 0.777017, model1_loss: 0.308902, model2_loss: 0.399868, disagreement: 0.000243
+[00:55:40.418] iter 20250: loss: 0.667990, model1_loss: 0.268774, model2_loss: 0.337473, disagreement: 0.000333
+[00:56:14.224] iter 20300: loss: 0.640869, model1_loss: 0.312391, model2_loss: 0.249113, disagreement: 0.000304
+[00:56:45.733] iter 20350: loss: 0.508582, model1_loss: 0.219061, model2_loss: 0.205983, disagreement: 0.000466
+[00:57:19.982] iter 20400: loss: 0.622401, model1_loss: 0.277688, model2_loss: 0.277884, disagreement: 0.000131
+[00:57:53.521] iter 20450: loss: 0.791447, model1_loss: 0.316005, model2_loss: 0.369256, disagreement: 0.000194
+[00:58:25.327] iter 20500: loss: 0.668693, model1_loss: 0.372400, model2_loss: 0.204007, disagreement: 0.000357
+[00:59:50.956] iter 20550: loss: 0.471023, model1_loss: 0.220803, model2_loss: 0.180505, disagreement: 0.000504
+[01:00:22.138] iter 20600: loss: 0.428537, model1_loss: 0.177094, model2_loss: 0.188113, disagreement: 0.000145
+[01:00:56.226] iter 20650: loss: 1.244562, model1_loss: 0.358003, model2_loss: 0.815368, disagreement: 0.000549
+[01:01:27.753] iter 20700: loss: 0.756842, model1_loss: 0.263526, model2_loss: 0.426585, disagreement: 0.000342
+[01:02:01.881] iter 20750: loss: 0.514609, model1_loss: 0.207434, model2_loss: 0.236163, disagreement: 0.000343
+[01:02:32.899] iter 20800: loss: 0.548427, model1_loss: 0.240045, model2_loss: 0.243570, disagreement: 0.000182
+[01:03:07.102] iter 20850: loss: 0.661120, model1_loss: 0.256012, model2_loss: 0.336879, disagreement: 0.000318
+[01:03:40.664] iter 20900: loss: 0.656548, model1_loss: 0.261749, model2_loss: 0.305558, disagreement: 0.000155
+[01:04:12.427] iter 20950: loss: 0.659598, model1_loss: 0.256856, model2_loss: 0.341513, disagreement: 0.000186
+[01:04:46.468] iter 21000: loss: 0.550624, model1_loss: 0.233005, model2_loss: 0.243556, disagreement: 0.000335
+[01:06:09.367] iter 21050: loss: 0.687377, model1_loss: 0.367049, model2_loss: 0.246688, disagreement: 0.000159
+[01:06:42.969] iter 21100: loss: 0.508873, model1_loss: 0.212195, model2_loss: 0.231214, disagreement: 0.000177
+[01:07:14.397] iter 21150: loss: 0.614154, model1_loss: 0.253732, model2_loss: 0.293537, disagreement: 0.000328
+[01:07:48.663] iter 21200: loss: 0.463467, model1_loss: 0.196405, model2_loss: 0.189350, disagreement: 0.000187
+[01:08:22.300] iter 21250: loss: 0.630418, model1_loss: 0.266642, model2_loss: 0.267568, disagreement: 0.000297
+[01:08:54.031] iter 21300: loss: 0.594535, model1_loss: 0.244952, model2_loss: 0.279846, disagreement: 0.000285
+[01:09:28.163] iter 21350: loss: 0.441015, model1_loss: 0.206391, model2_loss: 0.180378, disagreement: 0.000344
+[01:09:59.376] iter 21400: loss: 0.865506, model1_loss: 0.324624, model2_loss: 0.466778, disagreement: 0.000183
+[01:10:33.711] iter 21450: loss: 0.659748, model1_loss: 0.280576, model2_loss: 0.304845, disagreement: 0.000423
+[01:11:05.153] iter 21500: loss: 1.997533, model1_loss: 0.327546, model2_loss: 1.599131, disagreement: 0.000440
+[01:12:29.494] iter 21550: loss: 0.493396, model1_loss: 0.200335, model2_loss: 0.232276, disagreement: 0.000183
+[01:13:00.589] iter 21600: loss: 0.390193, model1_loss: 0.170457, model2_loss: 0.152876, disagreement: 0.000116
+[01:13:34.880] iter 21650: loss: 0.520733, model1_loss: 0.210397, model2_loss: 0.239804, disagreement: 0.000428
+[01:14:08.406] iter 21700: loss: 0.448470, model1_loss: 0.165802, model2_loss: 0.225290, disagreement: 0.000196
+[01:14:40.146] iter 21750: loss: 0.685591, model1_loss: 0.186332, model2_loss: 0.184516, disagreement: 0.000172
+[01:15:14.085] iter 21800: loss: 0.429116, model1_loss: 0.173025, model2_loss: 0.196495, disagreement: 0.000169
+[01:15:45.676] iter 21850: loss: 0.605370, model1_loss: 0.256195, model2_loss: 0.288613, disagreement: 0.000252
+[01:16:19.424] iter 21900: loss: 0.560472, model1_loss: 0.212087, model2_loss: 0.289091, disagreement: 0.000256
+[01:16:50.958] iter 21950: loss: 0.503727, model1_loss: 0.183559, model2_loss: 0.256672, disagreement: 0.000200
+[01:17:25.093] iter 22000: loss: 0.730772, model1_loss: 0.319509, model2_loss: 0.339699, disagreement: 0.000252
+[01:18:49.548] iter 22050: loss: 0.768516, model1_loss: 0.369211, model2_loss: 0.317577, disagreement: 0.000221
+[01:19:21.451] iter 22100: loss: 0.474090, model1_loss: 0.221369, model2_loss: 0.194687, disagreement: 0.000230
+[01:19:55.507] iter 22150: loss: 0.553933, model1_loss: 0.246303, model2_loss: 0.234713, disagreement: 0.000211
+[01:20:26.692] iter 22200: loss: 0.673202, model1_loss: 0.269650, model2_loss: 0.333425, disagreement: 0.000279
+[01:21:00.723] iter 22250: loss: 0.377065, model1_loss: 0.169394, model2_loss: 0.151496, disagreement: 0.000287
+[01:21:32.188] iter 22300: loss: 0.576490, model1_loss: 0.211547, model2_loss: 0.298940, disagreement: 0.000413
+[01:22:06.362] iter 22350: loss: 0.382075, model1_loss: 0.163901, model2_loss: 0.144780, disagreement: 0.000383
+[01:22:37.633] iter 22400: loss: 0.510354, model1_loss: 0.213948, model2_loss: 0.214077, disagreement: 0.000081
+[01:23:11.918] iter 22450: loss: 2.991683, model1_loss: 0.201214, model2_loss: 2.477738, disagreement: 0.000193
+[01:23:45.235] iter 22500: loss: 0.440011, model1_loss: 0.185879, model2_loss: 0.196640, disagreement: 0.000173
+[01:25:08.292] iter 22550: loss: 1.116123, model1_loss: 0.456036, model2_loss: 0.564804, disagreement: 0.000236
+[01:25:42.383] iter 22600: loss: 0.751956, model1_loss: 0.309442, model2_loss: 0.383084, disagreement: 0.000701
+[01:26:14.009] iter 22650: loss: 1.002067, model1_loss: 0.476776, model2_loss: 0.454765, disagreement: 0.000372
+[01:26:47.803] iter 22700: loss: 0.460350, model1_loss: 0.195131, model2_loss: 0.199471, disagreement: 0.000378
+[01:27:19.400] iter 22750: loss: 0.500723, model1_loss: 0.227290, model2_loss: 0.210515, disagreement: 0.000154
+[01:27:53.502] iter 22800: loss: 0.676580, model1_loss: 0.255795, model2_loss: 0.357581, disagreement: 0.000458
+[01:28:27.003] iter 22850: loss: 0.429044, model1_loss: 0.173113, model2_loss: 0.180146, disagreement: 0.000119
+[01:28:58.820] iter 22900: loss: 0.463405, model1_loss: 0.198728, model2_loss: 0.197684, disagreement: 0.000127
+[01:29:32.748] iter 22950: loss: 0.545765, model1_loss: 0.241162, model2_loss: 0.242030, disagreement: 0.000323
+[01:30:04.060] iter 23000: loss: 0.591998, model1_loss: 0.261685, model2_loss: 0.271416, disagreement: 0.000284
+[01:30:56.326] iteration 23000 : model2_mean_dice : 0.911772
+[01:31:30.024] iter 23050: loss: 0.690424, model1_loss: 0.283675, model2_loss: 0.349429, disagreement: 0.000493
+[01:32:01.587] iter 23100: loss: 0.675905, model1_loss: 0.293996, model2_loss: 0.322142, disagreement: 0.000239
+[01:32:36.021] iter 23150: loss: 0.620002, model1_loss: 0.251351, model2_loss: 0.300257, disagreement: 0.000292
+[01:33:07.146] iter 23200: loss: 0.475553, model1_loss: 0.189391, model2_loss: 0.208045, disagreement: 0.000197
+[01:33:41.483] iter 23250: loss: 0.552640, model1_loss: 0.206797, model2_loss: 0.277409, disagreement: 0.000353
+[01:34:14.964] iter 23300: loss: 0.526865, model1_loss: 0.204108, model2_loss: 0.245018, disagreement: 0.000154
+[01:34:46.778] iter 23350: loss: 0.497874, model1_loss: 0.217068, model2_loss: 0.214821, disagreement: 0.000303
+[01:35:20.907] iter 23400: loss: 0.489739, model1_loss: 0.210435, model2_loss: 0.222126, disagreement: 0.000314
+[01:35:52.390] iter 23450: loss: 0.620827, model1_loss: 0.253116, model2_loss: 0.308546, disagreement: 0.000301
+[01:36:26.189] iter 23500: loss: 0.470042, model1_loss: 0.194685, model2_loss: 0.220035, disagreement: 0.000428
+[01:37:49.125] iter 23550: loss: 0.508663, model1_loss: 0.199778, model2_loss: 0.251617, disagreement: 0.000246
+[01:38:23.286] iter 23600: loss: 0.707755, model1_loss: 0.315836, model2_loss: 0.329458, disagreement: 0.000201
+[01:38:56.714] iter 23650: loss: 0.781819, model1_loss: 0.321649, model2_loss: 0.410447, disagreement: 0.000158
+[01:39:28.650] iter 23700: loss: 0.505307, model1_loss: 0.203014, model2_loss: 0.249270, disagreement: 0.000258
+[01:40:02.582] iter 23750: loss: 0.388981, model1_loss: 0.148663, model2_loss: 0.160068, disagreement: 0.000218
+[01:40:33.780] iter 23800: loss: 0.503641, model1_loss: 0.211121, model2_loss: 0.233712, disagreement: 0.000260
+[01:41:07.765] iter 23850: loss: 0.438729, model1_loss: 0.137381, model2_loss: 0.228212, disagreement: 0.000122
+[01:41:39.083] iter 23900: loss: 0.964546, model1_loss: 0.375342, model2_loss: 0.509093, disagreement: 0.000362
+[01:42:13.531] iter 23950: loss: 0.451874, model1_loss: 0.189606, model2_loss: 0.191861, disagreement: 0.000200
+[01:42:44.634] iter 24000: loss: 0.880229, model1_loss: 0.399122, model2_loss: 0.403585, disagreement: 0.000186
+[01:44:09.032] iter 24050: loss: 0.494498, model1_loss: 0.216804, model2_loss: 0.211695, disagreement: 0.000274
+[01:44:42.634] iter 24100: loss: 0.595708, model1_loss: 0.242370, model2_loss: 0.292272, disagreement: 0.000209
+[01:45:14.524] iter 24150: loss: 0.686081, model1_loss: 0.331763, model2_loss: 0.255601, disagreement: 0.000139
+[01:45:48.642] iter 24200: loss: 0.553952, model1_loss: 0.227629, model2_loss: 0.242581, disagreement: 0.000292
+[01:46:20.159] iter 24250: loss: 0.391753, model1_loss: 0.159903, model2_loss: 0.159604, disagreement: 0.000065
+[01:46:53.980] iter 24300: loss: 0.479850, model1_loss: 0.200912, model2_loss: 0.230898, disagreement: 0.000146
+[01:47:25.596] iter 24350: loss: 0.451025, model1_loss: 0.172311, model2_loss: 0.213765, disagreement: 0.000377
+[01:47:59.724] iter 24400: loss: 0.532591, model1_loss: 0.204991, model2_loss: 0.266126, disagreement: 0.000225
+[01:48:33.299] iter 24450: loss: 0.483514, model1_loss: 0.200829, model2_loss: 0.211959, disagreement: 0.000224
+[01:49:05.161] iter 24500: loss: 1.042652, model1_loss: 0.272050, model2_loss: 0.707994, disagreement: 0.000267
+[01:50:30.907] iter 24550: loss: 0.383707, model1_loss: 0.166444, model2_loss: 0.168436, disagreement: 0.000185
+[01:51:02.182] iter 24600: loss: 0.797615, model1_loss: 0.374702, model2_loss: 0.364400, disagreement: 0.000561
+[01:51:36.301] iter 24650: loss: 0.999536, model1_loss: 0.410688, model2_loss: 0.504835, disagreement: 0.000318
+[01:52:07.784] iter 24700: loss: 0.614701, model1_loss: 0.275739, model2_loss: 0.272645, disagreement: 0.000253
+[01:52:41.957] iter 24750: loss: 0.571268, model1_loss: 0.260125, model2_loss: 0.233085, disagreement: 0.000358
+[01:53:13.129] iter 24800: loss: 0.688477, model1_loss: 0.296141, model2_loss: 0.323959, disagreement: 0.000239
+[01:53:47.298] iter 24850: loss: 0.610842, model1_loss: 0.257054, model2_loss: 0.297275, disagreement: 0.000119
+[01:54:20.828] iter 24900: loss: 0.427163, model1_loss: 0.184835, model2_loss: 0.185910, disagreement: 0.000227
+[01:54:52.737] iter 24950: loss: 0.515181, model1_loss: 0.227485, model2_loss: 0.233945, disagreement: 0.000223
+[01:55:26.774] iter 25000: loss: 0.543259, model1_loss: 0.213735, model2_loss: 0.257794, disagreement: 0.000340
+[01:56:50.163] iter 25050: loss: 0.529575, model1_loss: 0.220348, model2_loss: 0.245378, disagreement: 0.000108
+[01:57:23.724] iter 25100: loss: 0.499120, model1_loss: 0.230118, model2_loss: 0.202970, disagreement: 0.000224
+[01:57:55.166] iter 25150: loss: 0.484947, model1_loss: 0.183716, model2_loss: 0.232292, disagreement: 0.000492
+[01:58:29.446] iter 25200: loss: 0.506373, model1_loss: 0.215469, model2_loss: 0.234052, disagreement: 0.000208
+[01:59:02.957] iter 25250: loss: 0.676936, model1_loss: 0.293328, model2_loss: 0.314041, disagreement: 0.000176
+[01:59:34.769] iter 25300: loss: 0.573912, model1_loss: 0.254804, model2_loss: 0.244701, disagreement: 0.000155
+[02:00:08.881] iter 25350: loss: 0.368939, model1_loss: 0.140646, model2_loss: 0.167071, disagreement: 0.000292
+[02:00:40.266] iter 25400: loss: 0.451796, model1_loss: 0.218231, model2_loss: 0.179342, disagreement: 0.000240
+[02:01:14.782] iter 25450: loss: 0.522069, model1_loss: 0.187134, model2_loss: 0.280860, disagreement: 0.000362
+[02:01:46.066] iter 25500: loss: 0.554127, model1_loss: 0.218343, model2_loss: 0.267797, disagreement: 0.000240
+[02:03:11.414] iter 25550: loss: 0.446110, model1_loss: 0.189404, model2_loss: 0.195216, disagreement: 0.000166
+[02:03:42.447] iter 25600: loss: 0.457734, model1_loss: 0.178309, model2_loss: 0.214640, disagreement: 0.000097
+[02:04:16.799] iter 25650: loss: 0.582617, model1_loss: 0.258007, model2_loss: 0.266293, disagreement: 0.000191
+[02:04:50.245] iter 25700: loss: 0.402003, model1_loss: 0.164097, model2_loss: 0.177536, disagreement: 0.000305
+[02:05:22.027] iter 25750: loss: 0.514087, model1_loss: 0.218307, model2_loss: 0.215320, disagreement: 0.000222
+[02:05:56.044] iter 25800: loss: 0.398343, model1_loss: 0.178310, model2_loss: 0.168913, disagreement: 0.000225
+[02:06:27.705] iter 25850: loss: 0.646329, model1_loss: 0.301027, model2_loss: 0.271679, disagreement: 0.000176
+[02:07:01.386] iter 25900: loss: 0.347054, model1_loss: 0.141575, model2_loss: 0.141284, disagreement: 0.000221
+[02:07:32.930] iter 25950: loss: 0.609561, model1_loss: 0.272822, model2_loss: 0.221492, disagreement: 0.000690
+[02:08:07.156] iter 26000: loss: 0.701573, model1_loss: 0.287052, model2_loss: 0.314879, disagreement: 0.000362
+[02:09:32.121] iter 26050: loss: 0.574634, model1_loss: 0.242412, model2_loss: 0.260056, disagreement: 0.000473
+[02:10:03.981] iter 26100: loss: 0.514733, model1_loss: 0.264734, model2_loss: 0.185374, disagreement: 0.000187
+[02:10:38.028] iter 26150: loss: 0.431214, model1_loss: 0.202694, model2_loss: 0.166383, disagreement: 0.000134
+[02:11:09.274] iter 26200: loss: 0.461558, model1_loss: 0.191450, model2_loss: 0.204930, disagreement: 0.000488
+[02:11:43.492] iter 26250: loss: 0.632701, model1_loss: 0.309991, model2_loss: 0.243457, disagreement: 0.000367
+[02:12:15.033] iter 26300: loss: 0.607658, model1_loss: 0.273217, model2_loss: 0.253859, disagreement: 0.000479
+[02:12:49.129] iter 26350: loss: 0.466961, model1_loss: 0.224256, model2_loss: 0.166992, disagreement: 0.000102
+[02:13:20.325] iter 26400: loss: 0.395949, model1_loss: 0.151309, model2_loss: 0.165285, disagreement: 0.000131
+[02:13:54.529] iter 26450: loss: 0.540937, model1_loss: 0.207685, model2_loss: 0.251148, disagreement: 0.000178
+[02:14:28.206] iter 26500: loss: 0.526560, model1_loss: 0.229340, model2_loss: 0.216811, disagreement: 0.000251
+[02:15:50.599] iter 26550: loss: 0.452737, model1_loss: 0.192375, model2_loss: 0.195794, disagreement: 0.000298
+[02:16:24.610] iter 26600: loss: 0.563472, model1_loss: 0.214501, model2_loss: 0.289828, disagreement: 0.000239
+[02:16:56.180] iter 26650: loss: 0.633231, model1_loss: 0.268259, model2_loss: 0.304046, disagreement: 0.000207
+[02:17:29.839] iter 26700: loss: 0.483254, model1_loss: 0.216314, model2_loss: 0.201681, disagreement: 0.000153
+[02:18:01.366] iter 26750: loss: 0.545362, model1_loss: 0.237922, model2_loss: 0.250229, disagreement: 0.000237
+[02:18:35.557] iter 26800: loss: 0.667048, model1_loss: 0.231356, model2_loss: 0.343042, disagreement: 0.000275
+[02:19:09.127] iter 26850: loss: 0.562243, model1_loss: 0.284499, model2_loss: 0.218893, disagreement: 0.000343
+[02:19:40.779] iter 26900: loss: 0.826341, model1_loss: 0.281240, model2_loss: 0.474382, disagreement: 0.000478
+[02:20:14.909] iter 26950: loss: 1.435691, model1_loss: 0.614393, model2_loss: 0.749897, disagreement: 0.000208
+[02:20:46.316] iter 27000: loss: 0.738902, model1_loss: 0.240045, model2_loss: 0.420208, disagreement: 0.000200
+[02:21:12.897] iteration 27000 : model1_mean_dice : 0.912429
+[02:22:12.204] iter 27050: loss: 0.700080, model1_loss: 0.242310, model2_loss: 0.396035, disagreement: 0.000246
+[02:22:43.798] iter 27100: loss: 1.042776, model1_loss: 0.416351, model2_loss: 0.555974, disagreement: 0.000555
+[02:23:18.027] iter 27150: loss: 0.681766, model1_loss: 0.267578, model2_loss: 0.353785, disagreement: 0.000381
+[02:23:49.052] iter 27200: loss: 0.452337, model1_loss: 0.172973, model2_loss: 0.218573, disagreement: 0.000106
+[02:24:23.272] iter 27250: loss: 0.658926, model1_loss: 0.288906, model2_loss: 0.304471, disagreement: 0.000271
+[02:24:56.857] iter 27300: loss: 0.646283, model1_loss: 0.256069, model2_loss: 0.329691, disagreement: 0.000250
+[02:25:28.580] iter 27350: loss: 0.675428, model1_loss: 0.280617, model2_loss: 0.320251, disagreement: 0.000247
+[02:26:02.697] iter 27400: loss: 0.638974, model1_loss: 0.280693, model2_loss: 0.288299, disagreement: 0.000320
+[02:26:34.340] iter 27450: loss: 0.581244, model1_loss: 0.230507, model2_loss: 0.290718, disagreement: 0.000271
+[02:27:08.054] iter 27500: loss: 0.588083, model1_loss: 0.228353, model2_loss: 0.293515, disagreement: 0.000649
+[02:28:31.107] iter 27550: loss: 0.615996, model1_loss: 0.221351, model2_loss: 0.314369, disagreement: 0.000448
+[02:29:05.226] iter 27600: loss: 0.512869, model1_loss: 0.220554, model2_loss: 0.228118, disagreement: 0.000289
+[02:29:38.799] iter 27650: loss: 2.350560, model1_loss: 0.520792, model2_loss: 1.779860, disagreement: 0.000263
+[02:30:10.523] iter 27700: loss: 0.505942, model1_loss: 0.209129, model2_loss: 0.236083, disagreement: 0.000221
+[02:30:44.548] iter 27750: loss: 0.433432, model1_loss: 0.185439, model2_loss: 0.190580, disagreement: 0.000223
+[02:31:15.825] iter 27800: loss: 0.423876, model1_loss: 0.175142, model2_loss: 0.184837, disagreement: 0.000261
+[02:31:49.758] iter 27850: loss: 0.544964, model1_loss: 0.189843, model2_loss: 0.275393, disagreement: 0.000202
+[02:32:21.302] iter 27900: loss: 0.475557, model1_loss: 0.186812, model2_loss: 0.203003, disagreement: 0.000371
+[02:32:55.368] iter 27950: loss: 0.513998, model1_loss: 0.217315, model2_loss: 0.226110, disagreement: 0.000305
+[02:33:26.415] iter 28000: loss: 0.435873, model1_loss: 0.150819, model2_loss: 0.209003, disagreement: 0.000304
+[02:34:51.053] iter 28050: loss: 0.531615, model1_loss: 0.208446, model2_loss: 0.223455, disagreement: 0.000554
+[02:35:24.560] iter 28100: loss: 0.374913, model1_loss: 0.162725, model2_loss: 0.164135, disagreement: 0.000180
+[02:35:56.390] iter 28150: loss: 0.423774, model1_loss: 0.172135, model2_loss: 0.200140, disagreement: 0.000248
+[02:36:30.534] iter 28200: loss: 0.696871, model1_loss: 0.278397, model2_loss: 0.349504, disagreement: 0.000254
+[02:37:02.121] iter 28250: loss: 0.572760, model1_loss: 0.284120, model2_loss: 0.211803, disagreement: 0.000199
+[02:37:35.869] iter 28300: loss: 0.504533, model1_loss: 0.213216, model2_loss: 0.235363, disagreement: 0.000227
+[02:38:07.409] iter 28350: loss: 0.637303, model1_loss: 0.295826, model2_loss: 0.278753, disagreement: 0.000165
+[02:38:41.485] iter 28400: loss: 0.722720, model1_loss: 0.306556, model2_loss: 0.318053, disagreement: 0.000100
+[02:39:14.994] iter 28450: loss: 0.765271, model1_loss: 0.314745, model2_loss: 0.372483, disagreement: 0.000436
+[02:39:46.815] iter 28500: loss: 0.582965, model1_loss: 0.212072, model2_loss: 0.305434, disagreement: 0.000253
+[02:40:13.336] iteration 28500 : model1_mean_dice : 0.912913
+[02:41:12.856] iter 28550: loss: 0.461407, model1_loss: 0.190185, model2_loss: 0.211100, disagreement: 0.000484
+[02:41:44.173] iter 28600: loss: 0.524769, model1_loss: 0.209340, model2_loss: 0.230367, disagreement: 0.000203
+[02:42:18.339] iter 28650: loss: 0.458463, model1_loss: 0.174954, model2_loss: 0.217841, disagreement: 0.000322
+[02:42:49.873] iter 28700: loss: 0.586196, model1_loss: 0.256153, model2_loss: 0.273366, disagreement: 0.000311
+[02:43:23.936] iter 28750: loss: 0.470891, model1_loss: 0.195373, model2_loss: 0.211061, disagreement: 0.000099
+[02:43:55.038] iter 28800: loss: 0.491098, model1_loss: 0.210010, model2_loss: 0.211769, disagreement: 0.000265
+[02:44:29.079] iter 28850: loss: 0.489515, model1_loss: 0.188800, model2_loss: 0.240465, disagreement: 0.000311
+[02:45:02.666] iter 28900: loss: 0.571856, model1_loss: 0.238230, model2_loss: 0.257017, disagreement: 0.000149
+[02:45:34.499] iter 28950: loss: 0.565699, model1_loss: 0.227495, model2_loss: 0.275449, disagreement: 0.000197
+[02:46:08.412] iter 29000: loss: 0.616428, model1_loss: 0.267551, model2_loss: 0.276508, disagreement: 0.000320
+[02:47:31.726] iter 29050: loss: 0.391888, model1_loss: 0.171928, model2_loss: 0.170473, disagreement: 0.000345
+[02:48:05.534] iter 29100: loss: 0.457909, model1_loss: 0.182037, model2_loss: 0.226480, disagreement: 0.000186
+[02:48:37.059] iter 29150: loss: 0.543299, model1_loss: 0.252886, model2_loss: 0.239373, disagreement: 0.000675
+[02:49:11.221] iter 29200: loss: 0.447645, model1_loss: 0.178014, model2_loss: 0.212991, disagreement: 0.000233
+[02:49:44.820] iter 29250: loss: 0.439674, model1_loss: 0.180146, model2_loss: 0.200743, disagreement: 0.000189
+[02:50:16.971] iter 29300: loss: 0.534811, model1_loss: 0.202885, model2_loss: 0.263632, disagreement: 0.000091
+[02:50:50.727] iter 29350: loss: 0.478770, model1_loss: 0.217321, model2_loss: 0.210249, disagreement: 0.000160
+[02:51:21.981] iter 29400: loss: 0.394361, model1_loss: 0.155022, model2_loss: 0.167116, disagreement: 0.000270
+[02:51:55.834] iter 29450: loss: 0.496996, model1_loss: 0.208111, model2_loss: 0.236011, disagreement: 0.000370
+[02:52:27.398] iter 29500: loss: 0.484599, model1_loss: 0.200917, model2_loss: 0.214901, disagreement: 0.000365
+[02:53:51.487] iter 29550: loss: 0.453326, model1_loss: 0.181459, model2_loss: 0.221413, disagreement: 0.000170
+[02:54:22.575] iter 29600: loss: 0.698619, model1_loss: 0.278727, model2_loss: 0.352409, disagreement: 0.000193
+[02:54:56.828] iter 29650: loss: 0.493788, model1_loss: 0.208871, model2_loss: 0.239877, disagreement: 0.000237
+[02:55:30.389] iter 29700: loss: 0.470235, model1_loss: 0.199706, model2_loss: 0.209272, disagreement: 0.000148
+[02:56:02.161] iter 29750: loss: 0.470761, model1_loss: 0.163922, model2_loss: 0.217034, disagreement: 0.000217
+[02:56:36.329] iter 29800: loss: 0.777742, model1_loss: 0.322069, model2_loss: 0.363075, disagreement: 0.000304
+[02:57:07.904] iter 29850: loss: 1.064024, model1_loss: 0.317834, model2_loss: 0.693698, disagreement: 0.000148
+[02:57:41.692] iter 29900: loss: 0.400949, model1_loss: 0.159466, model2_loss: 0.196243, disagreement: 0.000116
+[02:58:13.332] iter 29950: loss: 0.596541, model1_loss: 0.235732, model2_loss: 0.291684, disagreement: 0.000364
+[02:58:47.425] iter 30000: loss: 0.622076, model1_loss: 0.221424, model2_loss: 0.293893, disagreement: 0.000377

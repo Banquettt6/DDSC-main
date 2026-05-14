@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Large data/model files
+*.npy
+*.raw
+*.pth
+*.h5
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environment
+venv/
+env/
+.venv/

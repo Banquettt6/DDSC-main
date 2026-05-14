@@ -1,0 +1,319 @@
+[10:20:41.854] ================ START PRE-TRAINING (3D VNet) ================
+[10:20:41.854] Namespace(afce_lr=0.0001, base_lr=0.01, batch_size=4, consistency=0.1, consistency_rampup=200.0, deterministic=1, disagreement_weight=0.2, exp='Beta_FFT_LAHeart', gpu='0', label_num=8, labeled_bs=2, max_iterations=30000, num_classes=2, pre_iterations=10000, root_path='/home/xuxf/MISCode/beta-FFT-main_new/data/LA/data/2018LA_Seg_Training_Set/', seed=1337, u_weight=0.5)
+[10:20:41.988] Start pre_training using VNet (3D)
+[10:20:44.977] Pretrain Iter 50: loss: 0.382385, dice_loss: 0.462880, ce_loss: 0.301889
+[10:20:47.534] Pretrain Iter 100: loss: 0.303276, dice_loss: 0.363719, ce_loss: 0.242833
+[10:20:50.294] Pretrain Iter 150: loss: 0.191027, dice_loss: 0.233452, ce_loss: 0.148601
+[10:20:52.833] Pretrain Iter 200: loss: 0.099748, dice_loss: 0.095099, ce_loss: 0.104397
+[10:20:55.387] Pretrain Iter 250: loss: 0.161413, dice_loss: 0.158289, ce_loss: 0.164538
+[10:20:58.156] Pretrain Iter 300: loss: 0.090121, dice_loss: 0.095952, ce_loss: 0.084289
+[10:21:00.717] Pretrain Iter 350: loss: 0.164213, dice_loss: 0.145636, ce_loss: 0.182789
+[10:21:03.434] Pretrain Iter 400: loss: 0.079111, dice_loss: 0.065569, ce_loss: 0.092654
+[10:21:06.006] Pretrain Iter 450: loss: 0.082576, dice_loss: 0.087056, ce_loss: 0.078095
+[10:21:08.561] Pretrain Iter 500: loss: 0.056080, dice_loss: 0.051707, ce_loss: 0.060453
+[10:21:32.615] iteration 500 : best mean_dice : 0.514428
+[10:21:35.363] Pretrain Iter 550: loss: 0.107621, dice_loss: 0.098483, ce_loss: 0.116760
+[10:21:37.939] Pretrain Iter 600: loss: 0.042475, dice_loss: 0.043662, ce_loss: 0.041287
+[10:21:40.706] Pretrain Iter 650: loss: 0.059944, dice_loss: 0.061625, ce_loss: 0.058262
+[10:21:43.268] Pretrain Iter 700: loss: 0.055628, dice_loss: 0.054149, ce_loss: 0.057108
+[10:21:45.844] Pretrain Iter 750: loss: 0.057765, dice_loss: 0.053354, ce_loss: 0.062176
+[10:21:48.595] Pretrain Iter 800: loss: 0.048766, dice_loss: 0.048692, ce_loss: 0.048841
+[10:21:51.145] Pretrain Iter 850: loss: 0.045996, dice_loss: 0.044235, ce_loss: 0.047757
+[10:21:53.707] Pretrain Iter 900: loss: 0.039207, dice_loss: 0.037104, ce_loss: 0.041309
+[10:21:56.487] Pretrain Iter 950: loss: 0.037229, dice_loss: 0.038489, ce_loss: 0.035969
+[10:21:59.033] Pretrain Iter 1000: loss: 0.044399, dice_loss: 0.038982, ce_loss: 0.049815
+[10:22:24.573] Pretrain Iter 1050: loss: 0.039205, dice_loss: 0.036858, ce_loss: 0.041552
+[10:22:27.130] Pretrain Iter 1100: loss: 0.049893, dice_loss: 0.043614, ce_loss: 0.056172
+[10:22:29.672] Pretrain Iter 1150: loss: 0.053300, dice_loss: 0.043340, ce_loss: 0.063260
+[10:22:32.422] Pretrain Iter 1200: loss: 0.035131, dice_loss: 0.031389, ce_loss: 0.038872
+[10:22:34.971] Pretrain Iter 1250: loss: 0.053956, dice_loss: 0.046025, ce_loss: 0.061886
+[10:22:37.726] Pretrain Iter 1300: loss: 0.032684, dice_loss: 0.031049, ce_loss: 0.034319
+[10:22:40.282] Pretrain Iter 1350: loss: 0.042162, dice_loss: 0.037409, ce_loss: 0.046915
+[10:22:42.847] Pretrain Iter 1400: loss: 0.044519, dice_loss: 0.041706, ce_loss: 0.047331
+[10:22:45.613] Pretrain Iter 1450: loss: 0.034628, dice_loss: 0.034503, ce_loss: 0.034753
+[10:22:48.174] Pretrain Iter 1500: loss: 0.035949, dice_loss: 0.034864, ce_loss: 0.037033
+[10:23:12.201] iteration 1500 : best mean_dice : 0.525844
+[10:23:15.007] Pretrain Iter 1550: loss: 0.032649, dice_loss: 0.032236, ce_loss: 0.033063
+[10:23:17.563] Pretrain Iter 1600: loss: 0.025175, dice_loss: 0.024376, ce_loss: 0.025974
+[10:23:20.146] Pretrain Iter 1650: loss: 0.034672, dice_loss: 0.034514, ce_loss: 0.034830
+[10:23:22.882] Pretrain Iter 1700: loss: 0.098179, dice_loss: 0.078866, ce_loss: 0.117491
+[10:23:25.448] Pretrain Iter 1750: loss: 0.144282, dice_loss: 0.174242, ce_loss: 0.114322
+[10:23:27.976] Pretrain Iter 1800: loss: 0.032890, dice_loss: 0.030043, ce_loss: 0.035737
+[10:23:30.747] Pretrain Iter 1850: loss: 0.026474, dice_loss: 0.031682, ce_loss: 0.021265
+[10:23:33.284] Pretrain Iter 1900: loss: 0.027118, dice_loss: 0.027172, ce_loss: 0.027065
+[10:23:36.055] Pretrain Iter 1950: loss: 0.027578, dice_loss: 0.027449, ce_loss: 0.027707
+[10:23:38.603] Pretrain Iter 2000: loss: 0.023685, dice_loss: 0.024666, ce_loss: 0.022703
+[10:24:03.883] iteration 2000 : best mean_dice : 0.526140
+[10:24:06.452] Pretrain Iter 2050: loss: 0.024852, dice_loss: 0.025654, ce_loss: 0.024050
+[10:24:09.232] Pretrain Iter 2100: loss: 0.023813, dice_loss: 0.022610, ce_loss: 0.025016
+[10:24:11.774] Pretrain Iter 2150: loss: 0.030348, dice_loss: 0.032130, ce_loss: 0.028566
+[10:24:14.503] Pretrain Iter 2200: loss: 0.026075, dice_loss: 0.026778, ce_loss: 0.025372
+[10:24:17.068] Pretrain Iter 2250: loss: 0.026394, dice_loss: 0.025734, ce_loss: 0.027054
+[10:24:19.609] Pretrain Iter 2300: loss: 0.024270, dice_loss: 0.022666, ce_loss: 0.025874
+[10:24:22.398] Pretrain Iter 2350: loss: 0.025242, dice_loss: 0.028253, ce_loss: 0.022231
+[10:24:24.958] Pretrain Iter 2400: loss: 0.021975, dice_loss: 0.021938, ce_loss: 0.022012
+[10:24:27.720] Pretrain Iter 2450: loss: 0.022411, dice_loss: 0.023635, ce_loss: 0.021187
+[10:24:30.306] Pretrain Iter 2500: loss: 0.022228, dice_loss: 0.021647, ce_loss: 0.022810
+[10:24:54.093] iteration 2500 : best mean_dice : 0.546409
+[10:24:56.673] Pretrain Iter 2550: loss: 0.027590, dice_loss: 0.026304, ce_loss: 0.028877
+[10:24:59.473] Pretrain Iter 2600: loss: 0.024208, dice_loss: 0.021476, ce_loss: 0.026941
+[10:25:02.032] Pretrain Iter 2650: loss: 0.068617, dice_loss: 0.086849, ce_loss: 0.050385
+[10:25:04.583] Pretrain Iter 2700: loss: 0.023053, dice_loss: 0.022225, ce_loss: 0.023882
+[10:25:07.376] Pretrain Iter 2750: loss: 0.021249, dice_loss: 0.025452, ce_loss: 0.017045
+[10:25:09.955] Pretrain Iter 2800: loss: 0.079704, dice_loss: 0.090192, ce_loss: 0.069215
+[10:25:12.754] Pretrain Iter 2850: loss: 0.031205, dice_loss: 0.028653, ce_loss: 0.033756
+[10:25:15.343] Pretrain Iter 2900: loss: 0.024236, dice_loss: 0.022936, ce_loss: 0.025536
+[10:25:17.903] Pretrain Iter 2950: loss: 0.021454, dice_loss: 0.021232, ce_loss: 0.021676
+[10:25:20.691] Pretrain Iter 3000: loss: 0.024007, dice_loss: 0.020929, ce_loss: 0.027085
+[10:25:45.008] iteration 3000 : best mean_dice : 0.560649
+[10:25:47.600] Pretrain Iter 3050: loss: 0.022643, dice_loss: 0.023288, ce_loss: 0.021998
+[10:25:50.410] Pretrain Iter 3100: loss: 0.022168, dice_loss: 0.020888, ce_loss: 0.023448
+[10:25:52.967] Pretrain Iter 3150: loss: 0.022372, dice_loss: 0.021819, ce_loss: 0.022925
+[10:25:55.513] Pretrain Iter 3200: loss: 0.022945, dice_loss: 0.021331, ce_loss: 0.024558
+[10:25:58.309] Pretrain Iter 3250: loss: 0.028444, dice_loss: 0.024757, ce_loss: 0.032131
+[10:26:00.889] Pretrain Iter 3300: loss: 0.020036, dice_loss: 0.019548, ce_loss: 0.020523
+[10:26:03.682] Pretrain Iter 3350: loss: 0.021591, dice_loss: 0.021297, ce_loss: 0.021885
+[10:26:06.262] Pretrain Iter 3400: loss: 0.017702, dice_loss: 0.018581, ce_loss: 0.016823
+[10:26:08.813] Pretrain Iter 3450: loss: 0.022401, dice_loss: 0.020107, ce_loss: 0.024695
+[10:26:11.604] Pretrain Iter 3500: loss: 0.021434, dice_loss: 0.019198, ce_loss: 0.023670
+[10:26:38.005] Pretrain Iter 3550: loss: 0.021966, dice_loss: 0.021741, ce_loss: 0.022191
+[10:26:40.550] Pretrain Iter 3600: loss: 0.020204, dice_loss: 0.019222, ce_loss: 0.021186
+[10:26:43.327] Pretrain Iter 3650: loss: 0.018262, dice_loss: 0.018571, ce_loss: 0.017953
+[10:26:45.906] Pretrain Iter 3700: loss: 0.028589, dice_loss: 0.022495, ce_loss: 0.034682
+[10:26:48.719] Pretrain Iter 3750: loss: 0.019075, dice_loss: 0.021888, ce_loss: 0.016262
+[10:26:51.306] Pretrain Iter 3800: loss: 0.020418, dice_loss: 0.019870, ce_loss: 0.020965
+[10:26:53.863] Pretrain Iter 3850: loss: 0.023575, dice_loss: 0.020533, ce_loss: 0.026617
+[10:26:56.651] Pretrain Iter 3900: loss: 0.050773, dice_loss: 0.061625, ce_loss: 0.039920
+[10:26:59.233] Pretrain Iter 3950: loss: 0.015948, dice_loss: 0.018194, ce_loss: 0.013702
+[10:27:02.031] Pretrain Iter 4000: loss: 0.018444, dice_loss: 0.019087, ce_loss: 0.017800
+[10:27:27.443] iteration 4000 : best mean_dice : 0.573422
+[10:27:29.998] Pretrain Iter 4050: loss: 0.018534, dice_loss: 0.018793, ce_loss: 0.018275
+[10:27:32.551] Pretrain Iter 4100: loss: 0.045104, dice_loss: 0.049921, ce_loss: 0.040287
+[10:27:35.293] Pretrain Iter 4150: loss: 0.021027, dice_loss: 0.020776, ce_loss: 0.021277
+[10:27:37.841] Pretrain Iter 4200: loss: 0.018354, dice_loss: 0.018794, ce_loss: 0.017914
+[10:27:40.601] Pretrain Iter 4250: loss: 0.014530, dice_loss: 0.016739, ce_loss: 0.012321
+[10:27:43.165] Pretrain Iter 4300: loss: 0.020998, dice_loss: 0.021314, ce_loss: 0.020682
+[10:27:45.725] Pretrain Iter 4350: loss: 0.021081, dice_loss: 0.020037, ce_loss: 0.022125
+[10:27:48.463] Pretrain Iter 4400: loss: 0.019017, dice_loss: 0.017659, ce_loss: 0.020375
+[10:27:51.045] Pretrain Iter 4450: loss: 0.019522, dice_loss: 0.021485, ce_loss: 0.017559
+[10:27:53.591] Pretrain Iter 4500: loss: 0.020693, dice_loss: 0.019012, ce_loss: 0.022375
+[10:28:20.485] Pretrain Iter 4550: loss: 0.019175, dice_loss: 0.018691, ce_loss: 0.019658
+[10:28:23.041] Pretrain Iter 4600: loss: 0.015338, dice_loss: 0.015845, ce_loss: 0.014832
+[10:28:25.816] Pretrain Iter 4650: loss: 0.016653, dice_loss: 0.016510, ce_loss: 0.016796
+[10:28:28.364] Pretrain Iter 4700: loss: 0.017325, dice_loss: 0.019693, ce_loss: 0.014957
+[10:28:30.903] Pretrain Iter 4750: loss: 0.027150, dice_loss: 0.023718, ce_loss: 0.030582
+[10:28:33.716] Pretrain Iter 4800: loss: 0.015236, dice_loss: 0.017142, ce_loss: 0.013330
+[10:28:36.301] Pretrain Iter 4850: loss: 0.018331, dice_loss: 0.019191, ce_loss: 0.017472
+[10:28:39.095] Pretrain Iter 4900: loss: 0.015703, dice_loss: 0.017635, ce_loss: 0.013770
+[10:28:41.644] Pretrain Iter 4950: loss: 0.018168, dice_loss: 0.017675, ce_loss: 0.018662
+[10:28:44.223] Pretrain Iter 5000: loss: 0.014428, dice_loss: 0.015122, ce_loss: 0.013734
+[10:29:09.001] iteration 5000 : best mean_dice : 0.587369
+[10:29:11.810] Pretrain Iter 5050: loss: 0.030341, dice_loss: 0.024305, ce_loss: 0.036378
+[10:29:14.362] Pretrain Iter 5100: loss: 0.019852, dice_loss: 0.017358, ce_loss: 0.022346
+[10:29:17.119] Pretrain Iter 5150: loss: 0.019672, dice_loss: 0.019270, ce_loss: 0.020074
+[10:29:19.703] Pretrain Iter 5200: loss: 0.022298, dice_loss: 0.017743, ce_loss: 0.026853
+[10:29:22.248] Pretrain Iter 5250: loss: 0.018904, dice_loss: 0.019740, ce_loss: 0.018068
+[10:29:25.064] Pretrain Iter 5300: loss: 0.016763, dice_loss: 0.016004, ce_loss: 0.017521
+[10:29:27.651] Pretrain Iter 5350: loss: 0.016025, dice_loss: 0.017467, ce_loss: 0.014584
+[10:29:30.223] Pretrain Iter 5400: loss: 0.015104, dice_loss: 0.014968, ce_loss: 0.015239
+[10:29:33.011] Pretrain Iter 5450: loss: 0.013450, dice_loss: 0.014922, ce_loss: 0.011977
+[10:29:35.562] Pretrain Iter 5500: loss: 0.016003, dice_loss: 0.016108, ce_loss: 0.015897
+[10:30:02.359] Pretrain Iter 5550: loss: 0.017101, dice_loss: 0.016677, ce_loss: 0.017525
+[10:30:04.907] Pretrain Iter 5600: loss: 0.014222, dice_loss: 0.015219, ce_loss: 0.013225
+[10:30:07.463] Pretrain Iter 5650: loss: 0.015161, dice_loss: 0.015753, ce_loss: 0.014569
+[10:30:10.209] Pretrain Iter 5700: loss: 0.017870, dice_loss: 0.016466, ce_loss: 0.019274
+[10:30:12.789] Pretrain Iter 5750: loss: 0.013156, dice_loss: 0.014087, ce_loss: 0.012225
+[10:30:15.598] Pretrain Iter 5800: loss: 0.053690, dice_loss: 0.053544, ce_loss: 0.053837
+[10:30:18.147] Pretrain Iter 5850: loss: 0.016620, dice_loss: 0.016679, ce_loss: 0.016561
+[10:30:20.727] Pretrain Iter 5900: loss: 0.015026, dice_loss: 0.015265, ce_loss: 0.014787
+[10:30:23.538] Pretrain Iter 5950: loss: 0.014649, dice_loss: 0.015809, ce_loss: 0.013490
+[10:30:26.096] Pretrain Iter 6000: loss: 0.020112, dice_loss: 0.018123, ce_loss: 0.022101
+[10:30:52.869] Pretrain Iter 6050: loss: 0.012860, dice_loss: 0.013820, ce_loss: 0.011900
+[10:30:55.428] Pretrain Iter 6100: loss: 0.014134, dice_loss: 0.014457, ce_loss: 0.013812
+[10:30:58.007] Pretrain Iter 6150: loss: 0.016047, dice_loss: 0.019201, ce_loss: 0.012892
+[10:31:00.780] Pretrain Iter 6200: loss: 0.013907, dice_loss: 0.015309, ce_loss: 0.012506
+[10:31:03.344] Pretrain Iter 6250: loss: 0.017635, dice_loss: 0.017445, ce_loss: 0.017826
+[10:31:05.916] Pretrain Iter 6300: loss: 0.014042, dice_loss: 0.015607, ce_loss: 0.012478
+[10:31:08.718] Pretrain Iter 6350: loss: 0.013809, dice_loss: 0.014645, ce_loss: 0.012973
+[10:31:11.264] Pretrain Iter 6400: loss: 0.014360, dice_loss: 0.014703, ce_loss: 0.014016
+[10:31:14.017] Pretrain Iter 6450: loss: 0.013487, dice_loss: 0.014220, ce_loss: 0.012755
+[10:31:16.602] Pretrain Iter 6500: loss: 0.014953, dice_loss: 0.016467, ce_loss: 0.013439
+[10:31:43.851] Pretrain Iter 6550: loss: 0.016444, dice_loss: 0.015846, ce_loss: 0.017041
+[10:31:46.629] Pretrain Iter 6600: loss: 0.014281, dice_loss: 0.013504, ce_loss: 0.015057
+[10:31:49.202] Pretrain Iter 6650: loss: 0.012813, dice_loss: 0.013718, ce_loss: 0.011908
+[10:31:51.973] Pretrain Iter 6700: loss: 0.015443, dice_loss: 0.014547, ce_loss: 0.016338
+[10:31:54.536] Pretrain Iter 6750: loss: 0.014989, dice_loss: 0.014719, ce_loss: 0.015260
+[10:31:57.082] Pretrain Iter 6800: loss: 0.013522, dice_loss: 0.013730, ce_loss: 0.013315
+[10:31:59.831] Pretrain Iter 6850: loss: 0.014975, dice_loss: 0.014737, ce_loss: 0.015212
+[10:32:02.366] Pretrain Iter 6900: loss: 0.015656, dice_loss: 0.014832, ce_loss: 0.016481
+[10:32:05.090] Pretrain Iter 6950: loss: 0.053497, dice_loss: 0.056620, ce_loss: 0.050373
+[10:32:07.669] Pretrain Iter 7000: loss: 0.013277, dice_loss: 0.014112, ce_loss: 0.012442
+[10:32:34.838] Pretrain Iter 7050: loss: 0.012105, dice_loss: 0.014514, ce_loss: 0.009697
+[10:32:37.649] Pretrain Iter 7100: loss: 0.017322, dice_loss: 0.015502, ce_loss: 0.019142
+[10:32:40.228] Pretrain Iter 7150: loss: 0.011893, dice_loss: 0.013430, ce_loss: 0.010356
+[10:32:42.773] Pretrain Iter 7200: loss: 0.014254, dice_loss: 0.013249, ce_loss: 0.015259
+[10:32:45.585] Pretrain Iter 7250: loss: 0.013196, dice_loss: 0.014901, ce_loss: 0.011490
+[10:32:48.155] Pretrain Iter 7300: loss: 0.014759, dice_loss: 0.013710, ce_loss: 0.015808
+[10:32:50.968] Pretrain Iter 7350: loss: 0.017209, dice_loss: 0.016633, ce_loss: 0.017784
+[10:32:53.548] Pretrain Iter 7400: loss: 0.015749, dice_loss: 0.014700, ce_loss: 0.016798
+[10:32:56.090] Pretrain Iter 7450: loss: 0.019624, dice_loss: 0.015960, ce_loss: 0.023288
+[10:32:58.849] Pretrain Iter 7500: loss: 0.014621, dice_loss: 0.014421, ce_loss: 0.014821
+[10:33:26.161] Pretrain Iter 7550: loss: 0.013899, dice_loss: 0.013602, ce_loss: 0.014197
+[10:33:28.914] Pretrain Iter 7600: loss: 0.017096, dice_loss: 0.015466, ce_loss: 0.018727
+[10:33:31.491] Pretrain Iter 7650: loss: 0.014027, dice_loss: 0.013578, ce_loss: 0.014477
+[10:33:34.053] Pretrain Iter 7700: loss: 0.013040, dice_loss: 0.013450, ce_loss: 0.012629
+[10:33:36.831] Pretrain Iter 7750: loss: 0.017793, dice_loss: 0.015319, ce_loss: 0.020268
+[10:33:39.399] Pretrain Iter 7800: loss: 0.073966, dice_loss: 0.059849, ce_loss: 0.088082
+[10:33:42.168] Pretrain Iter 7850: loss: 0.014457, dice_loss: 0.017277, ce_loss: 0.011636
+[10:33:44.768] Pretrain Iter 7900: loss: 0.014026, dice_loss: 0.013321, ce_loss: 0.014730
+[10:33:47.318] Pretrain Iter 7950: loss: 0.013758, dice_loss: 0.013662, ce_loss: 0.013855
+[10:33:50.142] Pretrain Iter 8000: loss: 0.014111, dice_loss: 0.014065, ce_loss: 0.014158
+[10:34:17.022] Pretrain Iter 8050: loss: 0.039640, dice_loss: 0.044863, ce_loss: 0.034417
+[10:34:19.567] Pretrain Iter 8100: loss: 0.012225, dice_loss: 0.012294, ce_loss: 0.012157
+[10:34:22.310] Pretrain Iter 8150: loss: 0.014595, dice_loss: 0.014473, ce_loss: 0.014716
+[10:34:24.874] Pretrain Iter 8200: loss: 0.012381, dice_loss: 0.011711, ce_loss: 0.013051
+[10:34:27.648] Pretrain Iter 8250: loss: 0.013228, dice_loss: 0.012828, ce_loss: 0.013629
+[10:34:30.229] Pretrain Iter 8300: loss: 0.015050, dice_loss: 0.014731, ce_loss: 0.015370
+[10:34:32.804] Pretrain Iter 8350: loss: 0.012862, dice_loss: 0.012900, ce_loss: 0.012824
+[10:34:35.524] Pretrain Iter 8400: loss: 0.018856, dice_loss: 0.014257, ce_loss: 0.023455
+[10:34:38.071] Pretrain Iter 8450: loss: 0.013075, dice_loss: 0.012841, ce_loss: 0.013309
+[10:34:40.815] Pretrain Iter 8500: loss: 0.012679, dice_loss: 0.012559, ce_loss: 0.012799
+[10:35:08.055] Pretrain Iter 8550: loss: 0.015597, dice_loss: 0.016159, ce_loss: 0.015034
+[10:35:10.604] Pretrain Iter 8600: loss: 0.014284, dice_loss: 0.013544, ce_loss: 0.015025
+[10:35:13.364] Pretrain Iter 8650: loss: 0.012413, dice_loss: 0.012531, ce_loss: 0.012295
+[10:35:15.917] Pretrain Iter 8700: loss: 0.012280, dice_loss: 0.011931, ce_loss: 0.012629
+[10:35:18.694] Pretrain Iter 8750: loss: 0.038723, dice_loss: 0.037952, ce_loss: 0.039493
+[10:35:21.266] Pretrain Iter 8800: loss: 0.012797, dice_loss: 0.013393, ce_loss: 0.012202
+[10:35:23.847] Pretrain Iter 8850: loss: 0.012686, dice_loss: 0.012873, ce_loss: 0.012500
+[10:35:26.659] Pretrain Iter 8900: loss: 0.014962, dice_loss: 0.014216, ce_loss: 0.015707
+[10:35:29.230] Pretrain Iter 8950: loss: 0.009805, dice_loss: 0.010373, ce_loss: 0.009238
+[10:35:31.803] Pretrain Iter 9000: loss: 0.015693, dice_loss: 0.014698, ce_loss: 0.016687
+[10:35:57.170] iteration 9000 : best mean_dice : 0.606530
+[10:35:59.929] Pretrain Iter 9050: loss: 0.010907, dice_loss: 0.011675, ce_loss: 0.010139
+[10:36:02.493] Pretrain Iter 9100: loss: 0.011267, dice_loss: 0.011548, ce_loss: 0.010986
+[10:36:05.297] Pretrain Iter 9150: loss: 0.010565, dice_loss: 0.012969, ce_loss: 0.008162
+[10:36:07.883] Pretrain Iter 9200: loss: 0.011044, dice_loss: 0.011563, ce_loss: 0.010525
+[10:36:10.461] Pretrain Iter 9250: loss: 0.017014, dice_loss: 0.015660, ce_loss: 0.018369
+[10:36:13.281] Pretrain Iter 9300: loss: 0.016180, dice_loss: 0.014946, ce_loss: 0.017414
+[10:36:15.866] Pretrain Iter 9350: loss: 0.011587, dice_loss: 0.011167, ce_loss: 0.012006
+[10:36:18.632] Pretrain Iter 9400: loss: 0.011976, dice_loss: 0.011545, ce_loss: 0.012406
+[10:36:21.213] Pretrain Iter 9450: loss: 0.015706, dice_loss: 0.015132, ce_loss: 0.016280
+[10:36:23.799] Pretrain Iter 9500: loss: 0.044889, dice_loss: 0.047713, ce_loss: 0.042064
+[10:36:48.877] iteration 9500 : best mean_dice : 0.608561
+[10:36:51.654] Pretrain Iter 9550: loss: 0.053643, dice_loss: 0.037636, ce_loss: 0.069650
+[10:36:54.233] Pretrain Iter 9600: loss: 0.010726, dice_loss: 0.011275, ce_loss: 0.010176
+[10:36:56.996] Pretrain Iter 9650: loss: 0.013732, dice_loss: 0.013903, ce_loss: 0.013561
+[10:36:59.569] Pretrain Iter 9700: loss: 0.012793, dice_loss: 0.011855, ce_loss: 0.013731
+[10:37:02.152] Pretrain Iter 9750: loss: 0.010310, dice_loss: 0.010854, ce_loss: 0.009766
+[10:37:04.916] Pretrain Iter 9800: loss: 0.012391, dice_loss: 0.013141, ce_loss: 0.011640
+[10:37:07.478] Pretrain Iter 9850: loss: 0.024209, dice_loss: 0.019827, ce_loss: 0.028592
+[10:37:10.055] Pretrain Iter 9900: loss: 0.014461, dice_loss: 0.013505, ce_loss: 0.015417
+[10:37:12.855] Pretrain Iter 9950: loss: 0.012077, dice_loss: 0.011903, ce_loss: 0.012252
+[10:37:15.412] Pretrain Iter 10000: loss: 0.012529, dice_loss: 0.012658, ce_loss: 0.012399
+[10:37:39.614] ================ START SELF-TRAINING (3D VNet) ================
+[10:37:39.615] Namespace(afce_lr=0.0001, base_lr=0.01, batch_size=4, consistency=0.1, consistency_rampup=200.0, deterministic=1, disagreement_weight=0.2, exp='Beta_FFT_LAHeart', gpu='0', label_num=8, labeled_bs=2, max_iterations=30000, num_classes=2, pre_iterations=10000, root_path='/home/xuxf/MISCode/beta-FFT-main_new/data/LA/data/2018LA_Seg_Training_Set/', seed=1337, u_weight=0.5)
+[10:37:39.761] Start self_training with VNet (3D)
+[10:38:13.987] iter 50: loss: 3.837067, model1_loss: 1.534183, model2_loss: 1.596733, disagreement: 0.001075
+[10:38:45.303] iter 100: loss: 3.215883, model1_loss: 1.272373, model2_loss: 1.424199, disagreement: 0.001922
+[10:39:19.219] iter 150: loss: 3.087981, model1_loss: 1.184863, model2_loss: 1.248014, disagreement: 0.003625
+[10:39:50.456] iter 200: loss: 3.480642, model1_loss: 1.586459, model2_loss: 1.530177, disagreement: 0.000655
+[10:40:21.686] iter 250: loss: 2.571204, model1_loss: 1.073670, model2_loss: 0.979854, disagreement: 0.000595
+[10:40:55.543] iter 300: loss: 4.377983, model1_loss: 1.911853, model2_loss: 1.816419, disagreement: 0.002482
+[10:41:27.132] iter 350: loss: 2.816707, model1_loss: 1.187274, model2_loss: 1.225945, disagreement: 0.000657
+[10:42:00.284] iter 400: loss: 3.076594, model1_loss: 1.326932, model2_loss: 1.472533, disagreement: 0.001901
+[10:42:32.127] iter 450: loss: 2.761035, model1_loss: 1.240534, model2_loss: 1.255651, disagreement: 0.000670
+[10:43:03.300] iter 500: loss: 2.027319, model1_loss: 0.824982, model2_loss: 0.965888, disagreement: 0.000385
+[10:43:28.253] iteration 500 : model1_mean_dice : 0.716491
+[10:43:53.802] iteration 500 : model2_mean_dice : 0.696222
+[10:44:27.519] iter 550: loss: 2.880304, model1_loss: 1.238152, model2_loss: 1.356946, disagreement: 0.000868
+[10:44:58.747] iter 600: loss: 2.283319, model1_loss: 0.962920, model2_loss: 1.088559, disagreement: 0.002008
+[10:45:32.265] iter 650: loss: 3.157200, model1_loss: 1.300922, model2_loss: 1.420787, disagreement: 0.000836
+[10:46:03.921] iter 700: loss: 1.935032, model1_loss: 0.764600, model2_loss: 0.889040, disagreement: 0.000368
+[10:46:35.100] iter 750: loss: 2.345826, model1_loss: 1.123577, model2_loss: 1.013970, disagreement: 0.000354
+[10:47:08.811] iter 800: loss: 1.890061, model1_loss: 0.741719, model2_loss: 0.659221, disagreement: 0.000995
+[10:47:39.997] iter 850: loss: 1.907383, model1_loss: 0.871494, model2_loss: 0.794911, disagreement: 0.000654
+[10:48:11.417] iter 900: loss: 2.306725, model1_loss: 1.048695, model2_loss: 1.060751, disagreement: 0.000971
+[10:48:45.507] iter 950: loss: 2.208127, model1_loss: 1.055136, model2_loss: 0.986425, disagreement: 0.000883
+[10:49:16.842] iter 1000: loss: 1.509304, model1_loss: 0.651427, model2_loss: 0.651272, disagreement: 0.000584
+[10:49:42.826] iteration 1000 : model1_mean_dice : 0.771243
+[10:50:07.903] iteration 1000 : model2_mean_dice : 0.759594
+[10:50:41.623] iter 1050: loss: 2.231885, model1_loss: 1.076928, model2_loss: 0.858628, disagreement: 0.002517
+[10:51:12.906] iter 1100: loss: 1.301407, model1_loss: 0.533337, model2_loss: 0.607575, disagreement: 0.000629
+[10:51:44.073] iter 1150: loss: 2.411929, model1_loss: 1.082176, model2_loss: 1.193151, disagreement: 0.000447
+[10:52:17.860] iter 1200: loss: 2.885283, model1_loss: 1.549022, model2_loss: 1.142052, disagreement: 0.001344
+[10:52:49.415] iter 1250: loss: 1.569436, model1_loss: 0.769855, model2_loss: 0.610806, disagreement: 0.000515
+[10:53:22.552] iter 1300: loss: 2.254971, model1_loss: 0.962881, model2_loss: 0.949053, disagreement: 0.000615
+[10:53:54.339] iter 1350: loss: 1.396732, model1_loss: 0.633359, model2_loss: 0.578373, disagreement: 0.000613
+[10:54:25.581] iter 1400: loss: 1.856691, model1_loss: 0.813671, model2_loss: 0.678003, disagreement: 0.000447
+[10:54:59.305] iter 1450: loss: 1.943193, model1_loss: 0.689175, model2_loss: 1.054997, disagreement: 0.000940
+[10:55:30.494] iter 1500: loss: 1.668780, model1_loss: 0.804387, model2_loss: 0.718141, disagreement: 0.000545
+[10:55:56.913] iteration 1500 : model1_mean_dice : 0.800408
+[10:56:22.286] iteration 1500 : model2_mean_dice : 0.774458
+[10:56:55.384] iter 1550: loss: 1.971565, model1_loss: 0.888191, model2_loss: 0.875798, disagreement: 0.000588
+[10:57:27.117] iter 1600: loss: 1.393638, model1_loss: 0.678262, model2_loss: 0.550675, disagreement: 0.000943
+[10:57:58.357] iter 1650: loss: 2.240979, model1_loss: 0.923959, model2_loss: 1.124522, disagreement: 0.000533
+[10:58:32.048] iter 1700: loss: 1.474203, model1_loss: 0.562054, model2_loss: 0.724113, disagreement: 0.000167
+[10:59:03.323] iter 1750: loss: 1.675750, model1_loss: 0.760008, model2_loss: 0.764448, disagreement: 0.000241
+[10:59:34.488] iter 1800: loss: 2.199283, model1_loss: 0.829351, model2_loss: 1.218316, disagreement: 0.001628
+[11:00:08.821] iter 1850: loss: 1.527088, model1_loss: 0.617877, model2_loss: 0.768527, disagreement: 0.000515
+[11:00:40.084] iter 1900: loss: 1.273425, model1_loss: 0.495512, model2_loss: 0.613129, disagreement: 0.000645
+[11:01:13.654] iter 1950: loss: 1.763775, model1_loss: 0.885487, model2_loss: 0.767605, disagreement: 0.001047
+[11:01:44.752] iter 2000: loss: 1.563017, model1_loss: 0.528135, model2_loss: 0.895250, disagreement: 0.000511
+[11:02:10.978] iteration 2000 : model1_mean_dice : 0.820417
+[11:02:35.915] iteration 2000 : model2_mean_dice : 0.814007
+[11:03:06.602] iter 2050: loss: 1.260458, model1_loss: 0.488867, model2_loss: 0.626296, disagreement: 0.000165
+[11:03:40.453] iter 2100: loss: 2.206266, model1_loss: 1.058733, model2_loss: 1.025640, disagreement: 0.000650
+[11:04:12.113] iter 2150: loss: 1.103831, model1_loss: 0.447612, model2_loss: 0.507010, disagreement: 0.000264
+[11:04:45.443] iter 2200: loss: 1.995129, model1_loss: 0.949518, model2_loss: 0.898148, disagreement: 0.001388
+[11:05:17.154] iter 2250: loss: 1.407865, model1_loss: 0.669802, model2_loss: 0.595911, disagreement: 0.000314
+[11:05:48.418] iter 2300: loss: 1.409190, model1_loss: 0.607978, model2_loss: 0.664800, disagreement: 0.000471
+[11:06:22.102] iter 2350: loss: 1.840821, model1_loss: 0.790454, model2_loss: 0.872339, disagreement: 0.001232
+[11:06:53.595] iter 2400: loss: 1.156927, model1_loss: 0.527682, model2_loss: 0.491600, disagreement: 0.000142
+[11:07:27.233] iter 2450: loss: 1.656943, model1_loss: 0.636533, model2_loss: 0.704858, disagreement: 0.000276
+[11:07:58.926] iter 2500: loss: 1.407781, model1_loss: 0.605192, model2_loss: 0.662310, disagreement: 0.000424
+[11:08:25.297] iteration 2500 : model1_mean_dice : 0.845136
+[11:08:51.042] iteration 2500 : model2_mean_dice : 0.819290
+[11:09:21.820] iter 2550: loss: 1.165914, model1_loss: 0.459967, model2_loss: 0.593752, disagreement: 0.000407
+[11:09:55.615] iter 2600: loss: 1.625497, model1_loss: 0.778079, model2_loss: 0.695142, disagreement: 0.000302
+[11:10:26.823] iter 2650: loss: 2.580464, model1_loss: 1.301028, model2_loss: 1.181411, disagreement: 0.000351
+[11:10:58.112] iter 2700: loss: 1.686785, model1_loss: 0.720880, model2_loss: 0.795240, disagreement: 0.002618
+[11:11:32.392] iter 2750: loss: 2.554880, model1_loss: 0.896099, model2_loss: 1.521194, disagreement: 0.000361
+[11:12:03.556] iter 2800: loss: 0.971099, model1_loss: 0.419986, model2_loss: 0.411903, disagreement: 0.000937
+[11:12:37.208] iter 2850: loss: 2.781030, model1_loss: 1.643652, model2_loss: 0.984697, disagreement: 0.000880
+[11:13:08.395] iter 2900: loss: 1.840091, model1_loss: 0.757438, model2_loss: 0.935141, disagreement: 0.001246
+[11:13:39.580] iter 2950: loss: 1.332054, model1_loss: 0.604038, model2_loss: 0.594239, disagreement: 0.000971
+[11:14:13.442] iter 3000: loss: 1.591258, model1_loss: 0.693276, model2_loss: 0.787546, disagreement: 0.000893
+[11:14:40.496] iteration 3000 : model1_mean_dice : 0.852646
+[11:15:05.799] iteration 3000 : model2_mean_dice : 0.853451
+[11:15:36.520] iter 3050: loss: 1.502602, model1_loss: 0.694491, model2_loss: 0.714510, disagreement: 0.000330
+[11:16:09.550] iter 3100: loss: 1.720391, model1_loss: 0.713539, model2_loss: 0.815447, disagreement: 0.000201
+[11:16:41.351] iter 3150: loss: 3.112664, model1_loss: 1.571072, model2_loss: 1.440171, disagreement: 0.000166
+[11:17:12.654] iter 3200: loss: 1.190578, model1_loss: 0.513631, model2_loss: 0.553920, disagreement: 0.000963
+[11:17:46.443] iter 3250: loss: 1.563241, model1_loss: 0.597842, model2_loss: 0.749333, disagreement: 0.000810
+[11:18:17.799] iter 3300: loss: 2.076363, model1_loss: 1.147947, model2_loss: 0.783977, disagreement: 0.000304
+[11:18:51.571] iter 3350: loss: 1.773104, model1_loss: 0.590037, model2_loss: 1.047934, disagreement: 0.000249
+[11:19:23.359] iter 3400: loss: 1.524059, model1_loss: 0.616965, model2_loss: 0.751312, disagreement: 0.000744
+[11:19:54.717] iter 3450: loss: 1.576143, model1_loss: 0.670179, model2_loss: 0.767793, disagreement: 0.000306
+[11:20:28.451] iter 3500: loss: 1.454868, model1_loss: 0.749279, model2_loss: 0.594289, disagreement: 0.000600
+[11:21:50.421] iter 3550: loss: 1.492017, model1_loss: 0.673074, model2_loss: 0.697506, disagreement: 0.000875
+[11:22:21.605] iter 3600: loss: 1.778926, model1_loss: 0.706354, model2_loss: 0.966327, disagreement: 0.001481
+[11:22:55.937] iter 3650: loss: 1.949465, model1_loss: 0.838155, model2_loss: 0.997481, disagreement: 0.000253
+[11:23:27.258] iter 3700: loss: 1.273801, model1_loss: 0.480741, model2_loss: 0.680540, disagreement: 0.000378
+[11:24:00.961] iter 3750: loss: 2.793175, model1_loss: 1.195320, model2_loss: 1.465945, disagreement: 0.000344
+[11:24:32.234] iter 3800: loss: 0.809126, model1_loss: 0.336567, model2_loss: 0.363972, disagreement: 0.000438
+[11:25:03.562] iter 3850: loss: 0.941019, model1_loss: 0.411338, model2_loss: 0.431896, disagreement: 0.000313
+[11:25:37.358] iter 3900: loss: 1.620727, model1_loss: 0.768859, model2_loss: 0.741075, disagreement: 0.000660
+[11:26:09.107] iter 3950: loss: 1.189474, model1_loss: 0.491464, model2_loss: 0.566867, disagreement: 0.000432
+[11:26:42.306] iter 4000: loss: 1.604448, model1_loss: 0.757927, model2_loss: 0.734947, disagreement: 0.000752
+[11:27:09.524] iteration 4000 : model1_mean_dice : 0.860866
+[11:27:34.828] iteration 4000 : model2_mean_dice : 0.868913
+[11:28:05.377] iter 4050: loss: 1.592272, model1_loss: 0.762227, model2_loss: 0.738656, disagreement: 0.000455
+[11:28:36.518] iter 4100: loss: 1.027074, model1_loss: 0.442540, model2_loss: 0.464659, disagreement: 0.000478
+[11:29:10.394] iter 4150: loss: 0.981322, model1_loss: 0.414818, model2_loss: 0.454934, disagreement: 0.000531
+[11:29:41.616] iter 4200: loss: 1.031638, model1_loss: 0.456787, model2_loss: 0.463781, disagreement: 0.000431
+[11:30:15.219] iter 4250: loss: 1.911897, model1_loss: 0.947788, model2_loss: 0.856602, disagreement: 0.000157
+[11:30:47.008] iter 4300: loss: 1.020373, model1_loss: 0.429500, model2_loss: 0.476134, disagreement: 0.000610
+[11:31:18.387] iter 4350: loss: 2.278439, model1_loss: 1.161216, model2_loss: 1.031603, disagreement: 0.000651
+[11:31:51.993] iter 4400: loss: 1.614355, model1_loss: 0.613787, model2_loss: 0.902393, disagreement: 0.000405
+[11:32:23.415] iter 4450: loss: 1.014765, model1_loss: 0.407363, model2_loss: 0.499245, disagreement: 0.002103
+[11:32:54.481] iter 4500: loss: 1.287014, model1_loss: 0.549223, model2_loss: 0.613883, disagreement: 0.000992
